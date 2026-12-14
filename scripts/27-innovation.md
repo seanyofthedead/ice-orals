@@ -7,28 +7,18 @@ presenter: "Sean"
 target: "2:00"
 layered: true
 write_notes: true
-source: "v46 (12/14), Sean"
+source: "v48 (12/14), Sean rewrite"
 original_heading: "Slide 23 – Innovation (Sean) (Target (02:00)) (3:01)"
 ---
 
-[[Y:We don't start from scratch. ]]Across the top are six solutions from our library, built on work proven at other DHS components[[Y: with the same problems ICE has]]. We bring the business rules, then adapt and configure each one for your environment[[G:, however complex it is]].[[Y: Each one takes a job off your team's plate.]]
+When we trace a fund balance with Treasury difference, you get the likely transaction and our proposed fix. That's one of six solutions in Team Empirical's library, built on work proven at other DHS components.
 
-Fund balance with Treasury: your team starts each difference with the transaction found and a fix drafted.
+We flag TIER errors in draft GJs, so there's less rework during reporting. Intragovernmental: one view by trading partner to spot differences. For eliminations, we help resolve older differences so fewer carry into FSM. After privacy review, we reconcile each payroll, documenting how it ties to the books. A short daily list explains why transactions look unusual. You can investigate before close, first in FFMS and later alongside FSM's checks.
 
-GJ pre-check: TIER errors caught while the GJ is a draft, so less rework in the TIER window.
+At ICE OPR, our machine learning forecast[[Y:, which I worked on with Chris Tighe and Michele Jekel's Mission Support unit,]] cut forecast error from about 20 percent to under 2 percent[[Y:, and a 48-hour report dropped to under two minutes]]. At DHS, our voucher automation saves an estimated six hundred fifty labor hours a year.[[G: And at USCIS, our analysis flagged about 200 million dollars in obligations likely to close out, for further review.]]
 
-Intragovernmental: one view by trading partner, so less chasing across separate reports.
+We use your approved tools, so there's no new technology to propose. Once ICE grants access, we move faster. A person approves every fix. Repeat differences become new checks, each re-tested and approved by ICE. These checks can run on rules alone. We use AI only after ICE approval under PWS Section 21, within DHS headquarters requirements.[[Y: As DHS approves new AI tools, we'll bring each to you for ICE's approval.]]
 
-Eliminations: old Self-I differences worked down before cutover, so fewer carry forward into FSM.
-
-Payroll: each pay period tied to the books, with the evidence saved, once the privacy review is done.
-
-And anomaly watch: a short daily list of unusual transactions, with the reason, so fixes come before close[[Y:, on FFMS today and alongside FSM's own tools after go-live]].
-
-These six run on the approved technology on the left, so there's no new technology to propose.[[Y: If an AI feature isn't approved, the solution still runs on rules.]] Once ICE grants access, you pick which ones come first[[Y:, and we adapt and configure them for ICE]].
-
-[[Y:We've done it before. The row below is delivered work. ]]At ICE OPR, our machine learning forecast[[Y:, which I worked on with Chris Tighe and Michele Jekel's Mission Support unit,]] cut forecast error from about 20 percent to under 2 percent[[Y:, and a 48-hour report dropped to under two minutes]].[[Y: At DHS, our team's voucher automation saves an estimated 650 labor hours a year.]][[G: And at USCIS, our analysis flagged about 200 million dollars in obligations likely to close out, for further review.]]
-
-Approved corrections and repeat breaks become new rules, each re-tested and approved by ICE. A person approves every fix. As FSM goes live and DHS approves new AI tools, we'll bring each to you for ICE's approval, within DHS headquarters requirements.
+You choose what we adapt first, regardless of complexity. We'll estimate the effort and plan testing around your close.
 
 That's what Team Empirical brings to ICE. Ready now. Steady service. Proven results.

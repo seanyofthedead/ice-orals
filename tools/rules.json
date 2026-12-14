@@ -56,12 +56,12 @@
     "27-innovation": [
       "A person approves every fix",
       "re-tested and approved by ICE",
-      "DHS approves new AI tools",
       "within DHS headquarters requirements",
       "Once ICE grants access",
       "no new technology to propose",
       "Ready now. Steady service. Proven results.",
-      "library"
+      "library",
+      "PWS Section 21"
     ]
   },
   "required_note": "Hard gate: every phrase listed for a section must appear in its spoken text. Add entries for teammates' sections (from the PWS/ITO) as they're cleaned up.",
