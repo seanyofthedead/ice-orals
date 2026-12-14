@@ -1,0 +1,519 @@
+Gina, I reviewed the full oral presentation script against Factor 1 requirements and all five evaluation criteria, including the Technical Approach, Project Plan, and Phase-In Plan.
+Overall Assessment
+My assessment: The script is substantially aligned with Factor 1, but I would not consider it fully evaluation-ready yet.
+Team Empirical has a compelling story: deep knowledge of ICE OFM, an established workforce, demonstrated financial reporting and BPR results, and firsthand experience supporting DHS financial systems modernization.
+The script also does a good job explaining that OFM must accomplish three objectives simultaneously:
+Sustain financial operations and audit readiness.
+Improve processes, controls, and data quality.
+Prepare for CIBS/SAP modernization without disrupting operations.
+That is the right overarching message.
+However, I see several areas where the presentation could lose evaluation credit, particularly around demonstrating the full breadth of technical expertise, applying federal accounting requirements, providing specific execution methodologies, and showing that the Project Plan and Phase-In Plan comprehensively address the PWS.
+Importantly, the Government is evaluating more than whether Team Empirical understands ICE. It is evaluating whether the proposed approach gives the Government confidence that Team Empirical can execute every required task, deliver high-quality results, manage operational risks, and introduce feasible innovations.
+Below are my recommendations, prioritized by evaluation risk.
+1. Evaluation Criteria Compliance Assessment
+My biggest concern is Evaluation Criterion 4, followed by Criterion 1 and the Project Plan requirements.
+These are areas where relatively small script changes could materially improve the presentation.
+2. Highest-Priority Recommendations
+Priority 1: Explicitly Demonstrate Expertise Across All Evaluated Functional Areas
+Evaluation Criterion 1
+The Government specifically identifies eight functional areas:
+Accounting support, including reimbursables
+Payroll administration
+Fund Balance with Treasury
+Financial statements and footnote disclosures
+Intragovernmental transactions
+Budgetary accounting
+Comprehensive property management, across all asset classes
+SFFAS 54
+What I observed
+The script provides strong examples for:
+Financial reporting and TIER submissions
+BPR and automation
+Data cleansing and migration
+FBWT reconciliation and automation
+Payroll automation
+Intragovernmental reconciliation
+However, the coverage is uneven.
+Recommended changes
+Slide 8: Task 1B Approach
+This is the most logical place to establish the full breadth of technical capability.
+After introducing the nine Task 1B areas, I recommend adding:
+"These activities span OFM's core accounting responsibilities, including reimbursables, payroll, FBWT, financial reporting and disclosures, intragovernmental transactions, budgetary accounting, property, and lease accounting under SFFAS 54. Each requires specialized accounting knowledge, but all depend on accurate source data, effective reconciliations, and properly supported financial transactions."
+This establishes breadth, but it is not enough by itself to demonstrate proven capability.
+Slide 10: Demonstrated Experience
+I would also revise the experience discussion to connect existing qualifications to the evaluated functional areas.
+For example:
+"Our experience extends beyond preparing financial reporting deliverables. We apply specialized accounting expertise across property, payroll, intragovernmental transactions, reconciliations, and financial statement reporting, ensuring transactions are properly recorded, supported, and reflected in ICE's financial information."
+Then retain the existing quantitative proof points.
+One important distinction: Simply naming the eight areas demonstrates awareness, not proven expertise. Ideally, the slide or supporting oral discussion should associate each area with an actual Team Empirical capability, relevant experience, or concrete method.
+Why this matters
+The evaluation criteria explicitly list these functional areas.
+I would not leave it to evaluators to infer that financial reporting experience necessarily establishes expertise in SFFAS 54, budgetary accounting, or reimbursables.
+3. Priority 2: Strengthen Demonstration of Federal Accounting and Regulatory Knowledge
+Evaluation Criterion 4
+This is the clearest gap in the script.
+The Government specifically evaluates comprehensive knowledge and application of:
+Federal Accounting Standards
+USSGL
+FMFIA
+FFMIA
+GAAP
+FASAB standards
+Treasury Financial Manual
+OMB circulars and policies
+Current script
+Slide 9 references:
+"Every check strengthens your internal controls under USSGL, FMFIA and A-123."
+Slide 10 references:
+"Applying our comprehensive knowledge of regulatory guidance..."
+These statements are directionally appropriate, but neither fully demonstrates how Team Empirical applies federal accounting requirements to accomplish specific PWS tasks.
+I would strengthen Slide 10 rather than create a separate regulatory slide.
+Recommended Slide 10 revision
+Replace the opening with:
+"ICE OFM can have high confidence in Team Empirical because we combine specialized knowledge of ICE's financial operations with the practical application of federal accounting standards and reporting requirements.
+Our team applies FASAB standards, federal GAAP, USSGL requirements, the Treasury Financial Manual, and applicable OMB guidance to support accurate financial reporting, reconciliations, journal entries, and disclosures. We also understand the importance of FMFIA and FFMIA requirements in maintaining effective internal controls and supporting federal financial management compliance.
+This expertise is reflected in our results."
+Then transition directly into the ICE examples:
+"For ICE, we have supported 252 consecutive reporting periods, preparing TIER submissions, CRG deliverables, and audit support packages in accordance with applicable ICE, DHS, OMB, and Treasury requirements."
+Why I recommend this
+It directly addresses the standards identified in the evaluation criteria while connecting them to actual services.
+However, I would go one step further.
+Use one example that demonstrates how regulatory expertise influenced a specific accounting decision.
+For instance, the team could discuss:
+Identifying an incorrect USSGL classification and determining the appropriate correcting entry.
+Validating property accounting against applicable FASAB requirements.
+Reconciling budgetary and proprietary reporting relationships.
+Supporting SFFAS 54 lease accounting and disclosures.
+The strongest proof point is one where Team Empirical identified a regulatory or accounting issue, applied the correct guidance, and improved the resulting financial information.
+4. Priority 3: Strengthen the Project Plan
+Slide 21: Schedule Management and Project Plan
+This is one of the most important slides to improve.
+The solicitation states:
+"The Project Plan shall completely address the requirements and deliverables identified in the PWS."
+It also requires:
+"The Project Plan shall include the Offeror's strategy for ensuring quality deliverables are provided by Government deadlines."
+Current assessment
+The script explains that the project plan covers:
+Reporting and data management
+BPR
+Training and communications
+Service operations management
+Monthly reporting cycles
+FSM implementation activities
+However, it does not sufficiently explain how the project plan will be managed to ensure every deliverable is completed on time and meets quality requirements.
+This distinction matters.
+Describing the categories of work is not the same as demonstrating a comprehensive project management approach.
+What is missing or unclear
+I recommend strengthening five elements:
+1. Deliverable accountability
+Who is responsible for each deliverable?
+2. Schedule integration
+How are TIER, CRG, audit requests, FSM milestones, and other competing requirements coordinated?
+3. Quality checkpoints
+When are internal reviews performed relative to Government deadlines?
+4. Dependency management
+How are delays in receiving customer data, approvals, or other inputs managed?
+5. Escalation and recovery
+What happens when a deliverable is at risk?
+Recommended addition to Slide 21
+I would add the following after describing the monthly schedule and overall project plan:
+"Our Project Plan integrates all PWS tasks and deliverables with assigned responsibilities, Government deadlines, internal quality review milestones, and dependencies. We use this integrated schedule to anticipate competing demands across financial reporting, audit support, and FSM activities, allowing us to adjust resources before critical deadlines are affected.
+When risks emerge, our Program Manager coordinates corrective actions, escalates issues as needed, and monitors resolution to protect the quality and timeliness of OFM's deliverables."
+This would significantly strengthen alignment with the solicitation.
+Additional recommendation
+If the slide has room, I would make sure it visually communicates:
+PWS Deliverable → Assigned Owner → Internal QC → Government Deadline → Status/Risk Monitoring
+The script should then explain that management mechanism rather than simply listing workstreams.
+Compliance consideration: Confirm that the actual Project Plan, not just the oral narrative, maps every PWS requirement and deliverable to an accountable owner, schedule, and quality control process.
+5. Priority 4: Strengthen the Phase-In Plan
+Slide 22: Phase-In Plan
+The incumbent positioning is compelling.
+However, the solicitation specifically states:
+"The Phase-In Plan shall ensure support and services are identified, planned, and scheduled while transferring knowledge and files."
+Current assessment
+The script strongly emphasizes:
+Existing staffing
+Established system access
+Institutional knowledge
+Continuity of services
+Existing processes
+Familiarity with stakeholders
+These are excellent differentiators.
+My concern is that the script emphasizes why phase-in will be easier without adequately demonstrating how every phase-in requirement will be executed.
+Recommended improvements
+The oral presentation should clearly communicate:
+Recommended Slide 22 revision
+I would retain the four-phase approach but make the execution requirements more explicit.
+For example:
+"Our incumbent position allows us to approach Phase-In differently. Rather than establishing an entirely new operation, we will validate and transition an existing, fully functioning team into the new contract.
+Our Phase-In Plan identifies the required services, assigned personnel, transition activities, milestones, and completion criteria. We will validate staff suitability and system access, confirm knowledge and file transfer requirements, align procedures and deliverables to the new PWS, and incorporate expanded responsibilities such as Payroll and FBWT.
+Throughout Phase-In, our existing team will continue supporting OFM's reporting cycles, reconciliations, audit requirements, and modernization activities without interruption."
+Important recommendation: Remove "No Transition Risk"
+I noticed this language appears multiple times:
+Slide 22: "No workforce transition risk"
+Slide 24: "No transition risk"
+Slide 24: "No training"
+I would change this.
+Even an incumbent team faces potential risks associated with:
+New contract requirements
+Expanded scope
+Suitability and access verification
+Personnel realignment
+Knowledge and file transfer
+Contract administration
+Claiming there is absolutely no transition risk is unnecessarily absolute and may weaken credibility.
+Recommended alternative:
+"Our fully staffed, cleared incumbent workforce significantly reduces transition risk and enables uninterrupted mission support from Day One."
+This is strong, defensible, and consistent with the evaluation criteria.
+I would also avoid stating that no training is required, particularly when the scope includes expanded responsibilities and evolving FSM requirements.
+6. Priority 5: Strengthen the Risk Management Strategy
+Slide 19
+The risk management process is well organized:
+Identify
+Assess
+Mitigate
+Monitor
+However, the Government is specifically evaluating the ability to anticipate potential operational and technical problem areas and offer creative, feasible solutions.
+The current discussion focuses primarily on the risk management methodology.
+I would make the slide more specific to ICE.
+Recommended examples
+Recommended Slide 19 addition
+"For OFM, our risk management approach specifically anticipates competing reporting and FSM deadlines, data-quality issues, SAP functionality gaps, and the operational demands of expanded Payroll and FBWT support. We address these risks through integrated scheduling, early data validation, targeted BPR solutions, cross-functional staffing, and established escalation procedures."
+This demonstrates that Team Empirical is anticipating ICE's actual risks, not simply applying a generic risk management framework.
+I would retain the existing examples involving journal entries and cash adjustments to demonstrate that this approach has already produced results.
+7. Slide-by-Slide Recommendations
+Below are my recommendations for the remaining slides.
+Slides 0–3: Introductions, Differentiators, Understanding, and Overall Approach
+Assessment: Strong foundation, but some repetition.
+Slide 1: Why Team Empirical?
+The script repeatedly emphasizes that no competitor understands OFM better.
+I would reduce some of those statements.
+For example:
+"Our capabilities, knowledge and results are absolutely unmatched."
+And:
+"No other team understands OFM and the customer community better."
+These statements are difficult to substantiate and do not independently demonstrate technical capability.
+Suggested replacement:
+"Our established understanding of OFM's processes, stakeholders, financial systems, and reporting requirements allows us to sustain operations from Day One while advancing improvements already underway."
+This communicates a tangible benefit rather than an unsupported comparison.
+Slide 2: Overall Understanding
+One of the strongest slides in the script.
+The three priorities are well framed and directly relevant to OFM.
+I would retain the overall structure.
+My only recommendation is to explicitly mention that ICE supports multiple customer Components operating across different modernization timelines.
+That reinforces the complexity of the environment.
+Slide 3: Overall Approach
+The five elements are logical.
+However, I would clarify that the Transformation Plan is an integrated management mechanism, not simply a collection of modernization activities.
+The key message should be:
+"Our Transformation Plan connects current-state operations, known CIBS gaps, BPR priorities, data readiness, and workforce preparation into an actionable roadmap that OFM can use to manage modernization while sustaining financial operations."
+This would create a stronger connection to the Project Plan and risk management strategy.
+Slides 4–6: BPR
+Assessment: Strong, with opportunities to improve technical specificity.
+Slide 4: Understanding
+The property data example is valuable because it demonstrates firsthand understanding of OFM's challenges.
+However, the script repeats several benefits:
+Reduced processing time
+Improved efficiency
+Better data quality
+Stronger controls
+Audit readiness
+I would consolidate those benefits and spend more time explaining the specific problem.
+Recommended emphasis:
+"FR&A needs to spend less time compiling and correcting data and more time validating transactions, resolving exceptions, and preparing reliable information for CIBS."
+This is a clearer articulation of the business need.
+Slide 5: BPR Approach
+The Assess, Redesign, Implement, Sustain methodology is appropriate.
+I would strengthen how improvements are approved and measured.
+For example:
+"For each prioritized BPR opportunity, we establish the current processing baseline, develop the proposed future-state design, validate control and reporting requirements with process owners, and measure results after implementation."
+This adds methodological substance.
+Slide 6: Demonstrated Experience
+Strong slide.
+The ICE results are especially compelling:
+Nine FFMS System Change Requests
+Two automated Excel-based processes
+Nearly 200 hours of annual efficiencies
+Processing times reduced from days to minutes
+I would lead with those results.
+FEMA versus FBI example
+My recommendation is to use the FBI reimbursables automation example, assuming it is approved for use and the figures are validated.
+Why?
+Reimbursables are specifically identified in Evaluation Criterion 1.
+The example demonstrates an actual implemented solution.
+It includes a strong quantitative result.
+It reinforces Team Empirical's ability to improve discrete financial management processes.
+Suggested script:
+"At the FBI, we automated reimbursable agreement billing and collections using Python, reducing processing time by 98%, from three hours to six minutes. This demonstrates how we apply targeted automation to improve accounting operations while reducing manual effort."
+I would retain FEMA elsewhere in the presentation because the team already discusses FEMA modernization experience on Slide 16.
+Slides 7–10: Data Management and Financial Reporting
+Assessment: Strongest opportunity to demonstrate technical expertise.
+Slide 7: Understanding
+The script appropriately emphasizes that deliverables must be accurate, timely, and able to withstand audit scrutiny.
+I agree with this direction.
+However, I would remove the specific reference to Marlon holding the responsible party accountable for a CAP.
+That language is too personal for a formal oral evaluation.
+Suggested replacement:
+"When issues become audit findings or require corrective action plans, they create additional work for OFM and its customers. Our focus is identifying and resolving issues early, before they affect reporting or require formal remediation."
+Slide 8: Approach
+The five-step methodology is clear:
+Obtain → Validate → Process → Report → Preserve
+I particularly like the example involving the $25 million tie-point variance.
+It demonstrates detailed knowledge of ICE's accounting environment.
+However, I would ensure the example is technically validated before delivery, particularly the explanation involving TEAOF and the USSGL accounts.
+I would also add a sentence explicitly addressing the application of federal accounting guidance.
+Suggested addition:
+"Throughout this process, we apply applicable federal accounting standards, USSGL requirements, Treasury guidance, and DHS reporting instructions to validate accounting treatment, resolve discrepancies, and ensure deliverables are complete and properly supported."
+This would support Evaluation Criterion 4.
+Slide 9: AI-Assisted Reconciliation
+This is one of the most innovative sections.
+The example of identifying an FBWT discrepancy, researching potential matches, preparing a draft journal entry, and requiring human approval is compelling.
+However, I have three concerns.
+Concern 1: Technical feasibility
+The script references searching FFMS, IPAC, G-Invoicing, CARS, and TIER.
+It should be clear whether these integrations are:
+Already operational
+Existing capabilities that require configuration
+Proposed future integrations
+Do not imply that these capabilities are already available in ICE's environment if they still require development, access, or approval.
+Concern 2: Accounting controls
+The statement:
+"We draft the GJ at the right level: against the obligation when funding is there, higher when it isn't, and we aim for fewer plugs."
+I would revise this.
+"Fewer plugs" is not ideal language when discussing federal financial reporting and accounting integrity.
+Suggested replacement:
+"The solution identifies the underlying discrepancy and recommends the appropriate accounting action based on supporting transactions, available funding, and applicable accounting requirements. OFM personnel review and approve any proposed adjustment before posting."
+Concern 3: AI governance
+The script correctly emphasizes approval and human oversight.
+I would also avoid suggesting that AI models automatically learn from every user correction unless the proposed technology actually supports that functionality and the learning process is approved.
+Instead:
+"We use approved corrections and recurring exceptions to refine reconciliation rules, subject to testing, validation, and ICE approval."
+This is more technically defensible.
+Slide 10: Demonstrated Experience
+This slide has excellent results.
+I would retain:
+252 consecutive reporting periods
+$843 million in PP&E data cleansing
+$176 million in UCOs
+Improvements in journal entry control effectiveness
+Coast Guard payroll automation
+However, clarify the relationship between the reported journal entry accuracy figures and the control operating effectiveness measurements.
+The statement:
+"We improved the accuracy of complex GJ packages in FAB from an 87% accuracy in control operating effectiveness to 100%..."
+could confuse evaluators.
+Suggested revision, if supported by the underlying testing results:
+"At ICE, we strengthened journal entry controls, improving tested control operating effectiveness from 87% to 100% in FAB and from 60% to 93% in FRB."
+This is more precise, provided those percentages are indeed control testing results.
+Slides 11–13: Training and Communications
+Assessment: Aligned, but could better demonstrate execution.
+The methodology is sound.
+However, the presentation could be stronger in explaining how the team will determine whether training is effective.
+Slide 12: Recommended addition
+"We will measure readiness through training completion, knowledge assessments, user feedback, and demonstrated proficiency in critical business processes. These results will help OFM identify where additional training or targeted support is needed before and after deployment."
+This strengthens feasibility and quality assurance.
+Slide 13: Demonstrated Experience
+The Secret Service example is excellent because it demonstrates scale:
+More than 1,000 personnel
+11 courses
+53 topics
+91 instructor-led sessions
+I would emphasize that Team Empirical knows how to translate complex financial system changes into role-specific training.
+That is particularly relevant given the staggered CIBS deployments.
+Slides 14–17: Service Operations Management and Transformation
+Assessment: Strong technical content, but clarify responsibilities and execution boundaries.
+Slide 14: Understanding
+The discussion of the ACCS and SAP master design is valuable.
+I would retain it.
+However, I would connect the problem more explicitly to financial reporting.
+Suggested addition:
+"The master design must support not only transaction processing but also ICE's budgetary, proprietary, managerial, and external reporting requirements. Decisions made during master data design directly affect how OFM will reconcile, analyze, and report financial information in CIBS."
+This reinforces the importance of getting the design right.
+Slide 15: Approach
+This slide has a potential scope issue.
+The script states:
+"We have already started with Data Migration Preparation... while executing migration strategies, wave plans, cutover schedules, mock migrations..."
+And:
+"We then perform Readiness Reviews and Compliance Assessments..."
+"From there, we implement Replication Designs..."
+These statements could imply that Team Empirical is responsible for activities that may belong to the System Integrator, EFS, or another FSM stakeholder.
+I would verify these responsibilities against the PWS.
+If Team Empirical is providing support rather than owning these activities, revise the language accordingly.
+For example:
+"We support OFM's migration readiness by validating legacy financial data, reviewing source-to-target mappings, identifying data-quality issues, and coordinating with the SI and EFS on migration testing, reconciliation, and resolution of exceptions."
+This demonstrates technical expertise without overstating responsibility.
+Slide 16: Demonstrated Experience
+The ICE data-cleansing figures are compelling.
+The FEMA and USCIS experience also offers an important differentiator: firsthand lessons from DHS Components progressing through FSM.
+However, I would remove the discussion suggesting FEMA went live despite incomplete testing and unresolved defects.
+Even if accurate, this introduces unnecessary concerns about implementation quality and may imply knowledge of sensitive program issues.
+Suggested alternative:
+"At FEMA, our team supported migration readiness by baselining more than 3,200 requirements and continues to provide SAP expertise and post-deployment support. These firsthand lessons help us anticipate operational challenges, strengthen readiness activities, and bring practical solutions to ICE before its own transition."
+Also verify all deployment dates before the presentation.
+Slide 17: Transformation Plan
+The Transformation Plan is a strong differentiator.
+However, the script should make clearer how the plan is used to drive execution.
+Suggested addition:
+"We use the Transformation Plan to connect identified process and data gaps to specific actions, responsible stakeholders, milestones, dependencies, and measurable outcomes. This provides OFM with visibility into what must be addressed before deployment, what can be improved today, and where leadership decisions are needed."
+This elevates the Transformation Plan from a strategic document to a practical management tool.
+Slides 18–20: Quality, Risk, and Staffing
+Slide 18: Quality Assurance
+The quality framework is appropriate, but the statement about meeting OFM's expectations of "100% accuracy" needs care.
+I would emphasize the objective of error prevention rather than guarantee perfect outcomes.
+Suggested revision:
+"Our quality management approach is designed to prevent errors, identify issues before submission, and ensure deliverables meet applicable requirements and Government deadlines."
+I would also add:
+"Each deliverable is subject to defined preparation, review, approval, and documentation requirements based on its complexity, sensitivity, and reporting deadline."
+This directly supports Evaluation Criterion 3.
+Slide 19: Risk Management
+See Priority 5 above.
+Slide 20: Staffing and Logistics
+This slide is particularly important because the evaluation criteria explicitly reference:
+"The adequacy of cleared personnel as demonstrated through the proposal and oral presentation."
+The script states that the team is fully staffed and cleared.
+That is a good starting point.
+However, I would ensure the presentation explicitly addresses:
+Number of cleared personnel, if appropriate and verified
+Coverage across all PWS workstreams
+Coverage for Payroll and FBWT
+Access to specialized SMEs
+Surge and backup arrangements
+Availability at contract start
+Suggested addition:
+"Our staffing model provides cleared personnel across the required functional areas, supported by experienced branch leads, cross-functional consultants, and specialized SMEs. We will realign personnel with existing OFM knowledge to support expanded Payroll and FBWT requirements while maintaining coverage of ongoing financial operations."
+Important: Do not imply that being 100% staffed for the incumbent scope automatically establishes complete staffing for the expanded PWS. The slide should distinguish existing coverage from planned realignment and any additional staffing requirements.
+Slide 23: Innovation
+Assessment: Strong potential, but the presentation needs to distinguish proven solutions from proposed ICE applications.
+The innovation section includes several compelling examples:
+ICE OPR forecasting improvements
+DHS voucher automation
+USCIS obligation analysis
+FBWT reconciliation
+Payroll automation
+Intragovernmental reconciliation
+The quantitative results are particularly useful.
+However, the current script creates some ambiguity around whether the solutions are:
+Already implemented at ICE.
+Operational at another agency.
+Available for configuration.
+Proposed for future development.
+I would make these distinctions explicit.
+Recommended opening
+"Our innovation approach starts with proven solutions, not untested concepts. Across ICE and other federal agencies, our team has already delivered automation and analytics that reduce processing time, improve accuracy, and strengthen financial oversight.
+We will evaluate these existing capabilities against OFM's priorities, configure appropriate solutions for ICE's environment, and implement them through established security, governance, testing, and approval processes."
+Then present the three quantitative results.
+Recommended closing
+"For OFM, this means practical opportunities to automate reconciliations, identify anomalies earlier, reduce manual journal entry preparation, and improve data quality. We will prioritize these opportunities based on operational impact, technical feasibility, and ICE's approval requirements."
+This directly addresses the Government's interest in creative and feasible solutions.
+I would also clarify the proposed AI architecture and governance:
+Which capabilities are deterministic automation versus AI.
+What systems and data access are required.
+Which approvals are prerequisites.
+How outputs are tested and validated.
+What happens if an AI use case is not approved.
+The current fallback to rules-based automation is a good risk mitigation strategy.
+9. Slide 24: Closing
+The closing has the right themes, but I would make it more directly responsive to the evaluation criteria.
+Currently, it emphasizes incumbency and competitive differentiation.
+I would elevate the five things the Government is actually evaluating:
+Proven technical expertise.
+Understanding of OFM's requirements.
+Specific, feasible execution methods.
+Federal accounting and compliance expertise.
+Innovation and risk management.
+Recommended closing script
+"Team Empirical brings ICE OFM a combination of proven technical expertise, established institutional knowledge, and a practical approach to sustaining financial operations while advancing modernization.
+Our team understands the complexities of OFM's financial reporting, accounting, internal controls, and customer requirements because we support these activities today. We bring the specialized expertise, cleared personnel, and established processes needed to maintain continuity and deliver high-quality services from Day One.
+Beyond continuity, we bring demonstrated results in BPR, automation, data quality, and financial systems modernization. Our experience across DHS Components, including those progressing through CIBS implementation, allows us to apply firsthand lessons and anticipate challenges before they affect ICE.
+Our integrated Project Plan, quality assurance processes, and risk management approach provide the structure needed to meet Government deadlines, maintain audit readiness, and advance modernization priorities.
+Most importantly, we are prepared to help OFM accomplish its three critical objectives: sustain today's operations, continuously improve performance, and successfully prepare for the future.
+Thank you for the opportunity to present Team Empirical's approach."
+This is more evaluation-focused and avoids repeating claims that no competitor can match the team.
+10. Additional Compliance Issues I Would Resolve Before the Final Dry Run
+These items warrant attention beyond general script improvements.
+Particular concern: Assumptions
+The solicitation is unusually explicit about technical assumptions.
+I would have the proposal lead confirm whether any proposed approach depends on assumptions such as:
+Availability of specific ICE system interfaces.
+Access to data or environments.
+Approval of AI technologies.
+Responsibilities assigned to the SI.
+Availability of Government personnel for decisions or reviews.
+These are not automatically solicitation assumptions simply because they are implementation dependencies. However, if the proposal conditions performance on Government actions or changes PWS obligations, that must be addressed carefully.
+If there are no technical assumptions, conditions, or exceptions, ensure the presentation does not inadvertently introduce any.
+12. My Recommended Priorities for the Team
+If I were providing final review comments to the oral presentation team, I would prioritize the following.
+13. My Final Assessment
+I believe Team Empirical has the substance needed for a strong Factor 1 presentation.
+The issue is not a lack of qualifications or experience. It is making sure the evaluators can clearly recognize how those qualifications satisfy each evaluation criterion.
+The strongest parts of the presentation are:
+The understanding of OFM's simultaneous operational and modernization priorities.
+The existing ICE institutional knowledge and cleared workforce.
+The quantified BPR, data-cleansing, reporting, and automation accomplishments.
+The firsthand experience supporting DHS Components through FSM.
+The practical opportunity to bring existing automation capabilities to ICE.
+The areas I would strengthen are:
+First, demonstrate comprehensive technical expertise. The Government specifically names reimbursables, payroll, FBWT, financial statements and disclosures, intragovernmental transactions, budgetary accounting, property, and SFFAS 54. The presentation should make it unmistakable that Team Empirical has the expertise and methodology to execute each.
+Second, make regulatory knowledge visible. This is a standalone evaluation criterion. Do not rely on evaluators to infer expertise from the team's reporting history.
+Third, demonstrate execution discipline. The Project Plan, Phase-In Plan, staffing, quality assurance, and risk management discussions should clearly establish how the team will deliver the full PWS scope, on time and to required quality standards.
+Fourth, position innovation as practical and achievable. The automation examples are compelling, but they need clear connections to ICE's processes, technology environment, approval requirements, and anticipated results.
+Fifth, reduce repetition to create room for stronger evidence. The team has already established its incumbent advantage. It does not need to prove that point on every slide.
+One final strategic recommendation
+I would not add another slide dedicated to demonstrating understanding of OFM.
+Slides 2 and 3 already establish the team's overarching understanding. What the evaluators need to see throughout the remaining presentation is how that understanding translates into specific methodologies, staffing decisions, quality controls, risk mitigation, and results.
+For each capability area, the most effective narrative is:
+What OFM needs → How Team Empirical will deliver it → What we have already accomplished → Why that gives ICE confidence in successful performance.
+That structure directly addresses the Government's stated objective of receiving an oral presentation that goes beyond repeating PWS requirements.
+Bottom line: I would retain the overall presentation structure and focus revisions on Slides 8, 10, 19, 20, 21, and 22, with targeted corrections to Slides 9, 15, and 23. Those changes would provide the greatest improvement in evaluation alignment without materially expanding the presentation.
+The most important remaining validation is a line-by-line PWS crosswalk, particularly for the Project Plan and Phase-In Plan. The evaluation language requires complete coverage, and the current script alone does not establish that every required task and deliverable has been addressed.
+Evaluation Criterion | Assessment | Key Observation
+1. Proven technical expertise across core functional areas | 🟡 Partially demonstrated | Strong financial reporting, BPR, and modernization experience, but several specifically evaluated accounting areas need more explicit coverage.
+2. Understanding of PWS objectives and execution strategy | 🟢 Strong | Demonstrates understanding of OFM's challenges. Some sections need stronger connections between identified challenges and specific execution actions.
+3. Specific methodologies, QA, customer service, and cleared personnel | 🟡 Needs strengthening | Methodologies are presented, but project controls, measurable QA procedures, and cleared staffing coverage need greater specificity.
+4. Federal accounting standards and regulatory requirements | 🔴 Significant gap | Regulatory knowledge is referenced, but comprehensive knowledge and application of the specifically listed standards are not sufficiently demonstrated.
+5. Risk management, innovation, logistics, and scheduling | 🟡 Needs strengthening | Strong innovation examples, but feasibility, implementation dependencies, operational risk mitigation, and schedule integration need more attention.
+Functional Area | Current Script | Recommendation
+Reimbursables | Limited discussion; FBI example is optional | Explain the methodology for reimbursable accounting, billing, collections, reconciliation, and resolution of differences.
+Payroll | Coast Guard example and proposed automation | Connect the experience to ICE payroll administration, reconciliations, adjustments, and reporting responsibilities.
+FBWT | Strong innovation discussion | Include the underlying accounting and reconciliation methodology, not just the automation.
+Financial statements and footnotes | Strong TIER discussion | Explicitly address financial statement preparation, footnote support, crosswalks, and disclosure validation.
+Intragovernmental transactions | Discussed in Slide 9 | Strengthen the methodology for trading-partner differences, eliminations, and reconciliation.
+Budgetary accounting | Limited explicit coverage | Demonstrate understanding of budgetary transactions, USSGL relationships, and reporting validation.
+Property management | Primarily PP&E data cleansing | Address all asset classes in scope, including accounting, reconciliation, valuation, and reporting.
+SFFAS 54 | Not explicitly addressed | Add a specific discussion of lease accounting and reporting responsibilities.
+Required Element | Recommended Emphasis
+Services identification | Confirm all PWS workstreams and deliverables are covered under the new contract.
+Planning | Establish phase-in activities, responsibilities, and acceptance criteria.
+Scheduling | Identify the sequencing and completion of required phase-in actions.
+Knowledge transfer | Validate documentation, institutional knowledge, and coverage for new or reassigned personnel.
+File transfer | Confirm required files, workpapers, records, and supporting documentation are appropriately transferred or made available.
+Staffing | Confirm suitability, clearances, system access, and coverage for expanded scope.
+Operational continuity | Maintain reporting, reconciliations, audit support, and other services throughout phase-in.
+Anticipated Risk | Proposed Mitigation | Benefit to ICE
+Competing TIER, CRG, and FSM deadlines | Integrated scheduling, resource planning, and prioritization | Protects reporting deadlines while advancing modernization
+Data-quality issues affecting CIBS migration | Early validation, reconciliation, and targeted data cleansing | Reduces migration and reporting risks
+SAP functionality gaps | Track known gaps, assess operational impacts, and develop BPR solutions | Maintains critical financial processes
+Payroll and FBWT expanded scope | Realign experienced personnel and validate coverage | Supports continuity across additional workstreams
+Delays in automation or AI approvals | Continue approved rules-based processes until additional capabilities are authorized | Avoids dependence on unapproved technology
+Staffing availability or surge requirements | Cross-functional coverage and access to partner SMEs | Reduces service disruption
+Issue | Location | Recommendation
+Technical assumptions, conditions, and exceptions | Factor 1 overall | Explicitly confirm whether any exist. If they do, disclose them in Factor 1 only, as required. Do not accidentally introduce conditions elsewhere.
+PWS completeness | Slides 8, 15, 21, 22 | Crosswalk every PWS task, deliverable, and phase-in item to the slides and project plan.
+Unsupported absolute claims | Slides 1, 18, 22, 24 | Reconsider "unmatched," "bulletproof," "100% accuracy," "no transition risk," and "no training."
+Staffing and clearances | Slides 20, 22 | Validate personnel availability, clearance/suitability status, and coverage for expanded scope.
+Scope and responsibility boundaries | Slide 15 | Distinguish Team Empirical's work from SI, EFS, and other stakeholder responsibilities.
+AI approval and dependencies | Slides 9, 23 | Clarify what is available now versus subject to configuration, access, and Government approval.
+Quantitative proof points | Slides 6, 10, 13, 16, 23 | Verify all reported results, measurement periods, and permission to use the examples.
+Deployment timelines | Slides 11, 16 | Verify FEMA, USCIS, CISA, and ICE deployment dates and sequence.
+Multiple script versions | Slides 9, 16, 23 | Select one final version and remove unused alternatives before rehearsal.
+Incomplete speaking cues | Slides 8, 15, 21 | Resolve "Let me tell you a true story," Gary's proposed story, and unfinished or duplicated language.
+Priority | Slide(s) | Required Action | Evaluation Benefit
+1. Critical | 8 and 10 | Demonstrate coverage of all eight evaluated accounting functional areas, including SFFAS 54. | Criterion 1
+2. Critical | 8 and 10 | Explicitly demonstrate application of federal accounting standards, USSGL, FASAB, FMFIA, FFMIA, TFM, and OMB guidance. | Criterion 4
+3. Critical | 21 | Strengthen Project Plan discussion of PWS deliverables, ownership, schedules, QC, dependencies, and deadlines. | Project Plan requirement; Criteria 2, 3, 5
+4. Critical | 22 | Demonstrate planned and scheduled phase-in activities, knowledge and file transfer, and expanded-scope coverage. | Phase-In requirement
+5. High | 19 | Identify specific ICE operational and technical risks with corresponding mitigations. | Criterion 5
+6. High | 20 | Demonstrate adequate cleared staffing across the entire PWS, including expanded requirements. | Criterion 3
+7. High | 9 and 23 | Distinguish existing automation capabilities from proposed applications and explain implementation feasibility. | Criterion 5
+8. High | 15 | Clarify responsibilities relative to the SI and EFS. | Criteria 2 and 3
+9. Medium | 5, 12, 17, 18 | Strengthen measurable execution, acceptance, quality, and performance monitoring methods. | Criteria 2 and 3
+10. Medium | 1, 22, 24 | Reduce repeated incumbency claims and replace absolute statements with evidence-based differentiation. | Overall evaluation confidence

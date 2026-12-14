@@ -1,0 +1,79 @@
+{
+  "banned_everywhere": [
+    "never a plug",
+    "fewer plugs",
+    "FBWT",
+    "right away",
+    "start immediately",
+    "on day one we deploy",
+    "thank you",
+    "turn it over",
+    "Jen "
+  ],
+  "banned_note": "Style rules from the team (Gina/Gary/Sean). Reported as WARN; fix in your own sections, flag to the owner in theirs.",
+  "required": {
+    "08-ca1-1a-experience": [
+      "BPR",
+      "current-state",
+      "future-state",
+      "FFMS system change requests",
+      "81",
+      "more than 70 financial management solutions",
+      "FBI",
+      "reimbursable",
+      "USSGL",
+      "Treasury Financial Manual",
+      "A-123",
+      "SAP S/4HANA"
+    ],
+    "11-ca1-1b-approach-sean": [
+      "AI-assisted data reconciliation",
+      "DHS TIER",
+      "adjusted trial balance",
+      "DHS consolidated financial statements",
+      "DHS-approved AI",
+      "identify, flag and help resolve discrepancies between FFMS and external systems like CARS and TIER",
+      "augments, not replaces, human review and decision-making",
+      "automate and find efficiencies in fund balance with Treasury, payroll, and intra- and intergovernmental",
+      "Section 21: use-case approval, security and governance",
+      "ICE approves before posting",
+      "ICE's independent test and evaluation",
+      "re-test every change",
+      "monitor it continuously",
+      "suspend it anytime",
+      "traceable, auditable and logged",
+      "quality assurance",
+      "USSGL",
+      "Treasury Financial Manual",
+      "FMFIA",
+      "FFMIA",
+      "A-123",
+      "feasible",
+      "risks we anticipate",
+      "trading-partner data comes in late",
+      "PWS 2.3"
+    ],
+    "27-innovation": [
+      "A person approves every fix",
+      "re-tested and approved by ICE",
+      "DHS approves new AI tools",
+      "within DHS headquarters requirements",
+      "Once ICE grants access",
+      "no new technology to propose",
+      "Ready now. Steady service. Proven results.",
+      "library"
+    ]
+  },
+  "required_note": "Hard gate: every phrase listed for a section must appear in its spoken text. Add entries for teammates' sections (from the PWS/ITO) as they're cleaned up.",
+  "wpm_by_presenter": {
+    "Sean": 115,
+    "Gary": 150,
+    "Crystal": 145,
+    "Jennifer": 130,
+    "Melissa": 130,
+    "default": 130
+  },
+  "wpm_note": "Words per minute used to estimate spoken time. Sean's 115 is from his practice runs; teammates' rates are calibrated from the self-timed (MM:SS) values in the 12/13 team script headings. Update after each timed rehearsal; a stopwatch beats this estimate.",
+  "total_limit": "60:00",
+  "total_note": "ITO Attachment B timing table: introductions and rules of engagement are 'Not specified'; the presentation has a 60-minute limit; the 15-minute Government Q&A window does not count. So the total excludes sections with count_time: false (introductions, unassigned section 19)."
+}

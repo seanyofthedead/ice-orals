@@ -1,0 +1,448 @@
+                                    RFP 70CMSW27R00000002
+                    Attachment B – Instructions to Offerors & Evaluation Criteria
+                      Source Selection Information – See RFO 2.101 and 3.104
+
+
+
+
+INSTRUCTIONS TO OFFERORS AND EVALUATION CRITERIA
+1. Procurement Approach
+   The Department of Homeland Security (DHS), Immigration and Customs Enforcement
+   (ICE), Office of the Chief Financial Officer (OCFO), Office of Financial Management
+   (OFM) has a requirement for Financial Statement Reporting Services. OFM requires support
+   in several key operational areas to develop, execute, and maintain business processes related
+   to financial management and the improvement of financial data quality. OFM also requires
+   support to ensure that the appropriate procedures are followed in the collection, analysis, and
+   recording of real and personal property data along with the capitalized property reconciliation
+   process, intra-Governmental and budgetary transactions and reconciliations. This Request for
+   Proposal (RFP) is prepared in accordance with RFO Subpart 16.507 1 and solicits proposals
+                                                                                    0F
+
+
+
+
+   from vendors under the General Services Administration (GSA) One Acquisition Solution for
+   Integrated Services Plus (OASIS+) Small Business Indefinite Delivery Indefinite Quantity
+   (IDIQ) contracts, Financial Domain, NAICS 541219. The Government anticipates a Firm-
+   Fixed Price (FFP) contract type. The single award Task Order’s anticipated period of
+   performance is a twelve (12) month base year with four (4) twelve (12) month option years.
+2. Solicitation Questions Due
+   All questions concerning this solicitation shall be submitted in writing via GSA eBuy, no
+   later than Monday, November 23, 2026, at 8:00am Eastern Standard Time (EST), to Contract
+   Specialist (CS), Garrett Bittinger, at Garrett.Bittinger@ice.dhs.gov, and the Contracting
+   Officer (CO), Amy Dallaire, at Amy.Dallaire@ice.dhs.gov.
+
+3. Written Proposal Due Date
+   Final written proposal submissions are due via email on Wednesday, December 2, 2026, at
+   8:00am EST, to Contract Specialist, Garrett Bittinger, at Garrett.Bittinger@ice.dhs.gov, and
+   the Contracting Officer, Amy Dallaire, at Amy.Dallaire@ice.dhs.gov.
+
+    No other methods of submission will be accepted, including submission via GSA e-Buy.
+
+
+
+
+1
+  In this document, citations to RFO Part 16 are citations specifically to Federal Acquisition Regulation (FAR) FAR
+Class Deviation 26-04, Rev. 1 for FAR Part 16, which was issued as part of the Revolutionary FAR Overhaul (RFO),
+which was implemented in response to Executive Order 14275, Restoring Common Sense to Federal Procurement,
+signed April 15, 2025.
+
+                                                                                                     Page 1 of 9
+                                 RFP 70CMSW27R00000002
+                Attachment B – Instructions to Offerors & Evaluation Criteria
+                  Source Selection Information – See RFO 2.101 and 3.104
+   The Government is not liable for any expenses incurred by the Offerors in developing and
+   submitting proposals in response to this notice.
+
+4. Oral Presentations
+   Oral Presentations will be tentatively scheduled between Monday, December 7, 2026,
+   through Wednesday, December 16, 2026. These dates are subject to change based on the
+   number of offers received. The Government will assign each Offeror a date and time to
+   participate in an oral presentation after written proposals are received. The Oral Presentation
+   will evaluate Factor 1.
+
+5. Instructions for Proposal Preparation
+   The following instructions are for the preparation and submissions of proposals. The purpose
+   of this section is the establish requirements for the format and content of proposals so that
+   proposals contain all essential information and can be evaluated equitably. Offerors are
+   instructed to read the entire RFP, including all attachments, prior to submitting questions
+   and/or preparing your proposal. Omission of any information from the proposal submission
+   requirements may result in rejection of the proposal.
+       (1) Offerors are expected to follow the detailed proposal preparation instructions fully
+           and carefully. The Government will rely on the information provided by the Offeror
+           to evaluate the proposals. It is therefore imperative that Offerors carefully follow the
+           instructions set forth below and submit their proposals in the format and with the
+           content specified below, providing all required information.
+
+       (2) Offerors are responsible for the accuracy and completeness of their proposal.
+
+6. Submission Instructions
+   The proposal contents are to be separated and submitted as standalone documents, labeled
+   with the Offeror’s Name, and a brief description, e.g., “Company A - Resume - John Doe”;
+   “Company A – Price Proposal” etc.…
+   Table 1, below, outlines the content of each area comprising an Offeror’s complete proposal.
+
+                   Proposal Section                                  Page Limit
+     Factor 1: Technical Approach                    N/A (Oral Presentation)
+     Factor 2: Key Personnel                         Resumes limited to 2 pages per resume
+     Factor 3: Price                                 No limit
+
+7. Page Size and Font
+   Page size shall be 8½ by 11-inch, using 12-point font. No reduction is permitted except for
+   organization charts or other graphic illustrations, or in headers/footers. In those instances
+   where reduction is allowable, Offerors shall ensure that the print is easily readable; no less
+   than 8-point font on graphs and 10-point font on tables. Each page shall have adequate
+   margins on each side (at least one (1) inch) of the page. Header/footer information (which
+
+                                                                                        Page 2 of 9
+                                 RFP 70CMSW27R00000002
+                 Attachment B – Instructions to Offerors & Evaluation Criteria
+                   Source Selection Information – See RFO 2.101 and 3.104
+   does not include any information to be evaluated) may be included in the 1” margin space.
+   Pages that exceed the maximum page limitation will not be evaluated.
+
+8. Evaluation Factors and Instructions
+
+  8.1. Factor 1 – Technical Approach (to include Project Plan and Phase-In Plan)
+       The Offeror shall provide sufficient information for the Government to evaluate its level
+       of confidence, regarding the Offeror’s Technical Approach as it aligns to the requirements
+       of the Performance Work Statement (PWS). The Government is seeking oral
+       presentations that go beyond mere repetition of the requirements by offering innovative
+       and effective management strategies and solutions that will ultimately result in the
+       highest quality services which are clearly visible to the stakeholders.
+      Assumptions: Offerors shall indicate, in this section only, if any technical related
+      assumptions have been made, conditions have been stipulated or exceptions have been
+      taken with the PWS as written. If technical assumptions are not noted in the oral
+      presentation, it will be assumed that the proposal reflects no technical assumptions for
+      award and agrees to comply with all the terms and conditions set forth herein. It is not the
+      responsibility of the Government to seek out and identify assumptions, conditions, or
+      exceptions buried within the proposal. Accordingly, any technical related assumptions
+      listed in any other section shall be null and void.
+
+      The Offeror shall provide a description of their technical approach, detailed and
+      complete, that clearly and fully demonstrates an understanding of the tasks and
+      requirements specified in the PWS. Phrases such as “standard procedures will be
+      employed” and “well known techniques will be used” are not considered to be adequate
+      descriptions. The techniques and procedures you plan to follow, in conjunction with the
+      task areas to be performed, must be described in as much detail as the Offeror determines
+      sufficiently explains the proposed technical approach or method.
+
+      The Technical Approach shall include the quality, innovation, comprehensiveness, and
+      feasibility of the methods and plans proposed to accomplish the tasks specified in the
+      PWS, and the application of the Offerors’ understanding in accomplishing these tasks.
+
+      The Project Plan shall completely address the requirements and deliverables identified in
+      the PWS. The Project Plan shall include the Offeror’s strategy for ensuring quality
+      deliverables are provided by Government deadlines.
+
+      The Phase-In Plan shall ensure support and services are identified, planned, and
+      scheduled while transferring knowledge and files. The plan shall include the items
+      identified in the PWS.
+
+
+
+
+                                                                                      Page 3 of 9
+                          RFP 70CMSW27R00000002
+          Attachment B – Instructions to Offerors & Evaluation Criteria
+            Source Selection Information – See RFO 2.101 and 3.104
+8.1.1. Location
+     The Government intends to hold these oral presentations via Microsoft Teams. The
+     order in which Offerors are scheduled for oral presentations will be selected by the
+     Government dependent upon availability.
+
+8.1.2. Offeror Participants
+     The Government requires that oral presentations be presented by no more than five
+     (5) personnel. The Government requires that the proposed Program Manager (Key
+     Personnel) be a presenter. Companies and individuals may participate in only one
+     oral presentation. If proposing a teaming arrangement, then the Government
+     requires at least one presenter from each of the two companies under the teaming
+     arrangement be current employees of the respective companies. For example, if
+     Company A and B are teaming, then at least one (1) current employee from
+     Company A and at least one (1) current employee from Company B are required to
+     be presenters at the oral presentation.
+
+8.1.3. Exchanges during Oral Presentation
+     The Government intends for the oral presentation to allow for interactive dialogue
+     between the Offeror and the Government. These exchanges are viewed as a
+     component of the oral presentation itself and do not constitute discussions.
+
+8.1.4. Use of Confidence Ratings
+     The Government will assess its level of confidence utilizing on-the-spot consensus
+     after each oral presentation.
+
+8.1.5. Rules of Engagement for Oral Presentations
+     The following information outlines how the oral presentations will be handled.
+
+         a) Oral presentations do not constitute discussions. The Offeror may be asked
+            questions during interactive dialogue about the information presented. These
+            exchanges do not constitute discussions. The Government will not ask
+            questions that will invite or allow the Offeror to revise or modify its
+            proposal. The Offeror shall not volunteer any information that might be
+            construed as revising, modifying or otherwise changing its proposal.
+
+         b) The Offeror shall enable video so that the Government may see and interact
+            with the Offeror’s participants.
+
+         c) The Offeror attendees shall mute their microphones when not speaking.
+
+         d) The Offeror can expect the presentation to be conducted via a Microsoft
+            Teams link provided by the Government.
+
+
+
+                                                                               Page 4 of 9
+                           RFP 70CMSW27R00000002
+           Attachment B – Instructions to Offerors & Evaluation Criteria
+             Source Selection Information – See RFO 2.101 and 3.104
+          e) The Offeror may not ask questions during the oral presentation. Any
+             questions asked should only deal with logistics and conduct of the oral
+             presentation.
+
+          f) The Offeror is in control of the material it presents and may choose not to
+             present or respond to any question provided by the Government.
+
+          g) Offeror participants shall not reach back, by telephone, email, or via any
+             other means, to any other personnel or people for assistance during the oral
+             presentation.
+
+          h) The Government intends to record the oral presentations and document all
+             transcripts as part of the contract file. Offerors are not authorized to
+             record any of the oral presentations.
+
+          i) The Government may ask clarifying questions during the oral presentation.
+             These questions may or may not be the same for each Offeror.
+
+          j) Offerors shall use PowerPoint presentation slides to help guide their
+             presentation. The PowerPoint presentation shall be no more than 25 slides.
+             Text on the slides shall have a minimum font size of 18. The Offeror shall
+             email a copy of the PowerPoint slides to the CS, Garrett Bittinger, at
+             Garrett.Bittinger@ice.dhs.gov, and the CO, Amy Dallaire, at
+             Amy.Dallaire@ice.dhs.gov, after the oral presentation is completed. Please
+             note that the oral presentation will be evaluated, not the PowerPoint slides.
+             PowerPoint slides will be used by the evaluators as a reference point.
+
+          k) Below is a timeline of the oral presentation.
+
+    Oral
+                                                                 Total Time Allotment (180
+Presentation          Oral Presentation Component
+                                                                          minutes)
+  Portion
+     1       Introductions and Rules of Engagement.            Not specified
+             The Offeror will present its oral
+     2                                                         60-minute limit
+             presentation/demonstration.
+             Window for Government to interrupt and ask        15 minutes, this will not count
+     3       questions during presentation if required for     against the presenters’ 60-
+             clarity of proposal details.                      minute time limit
+             The Government will caucus and formulate
+     4                                                         Up to 30 minutes
+             additional questions, if needed.
+             The Government and Offeror will engage in
+             an interactive dialogue (if needed at the sole
+     5       discretion of the Government) where the           Up to 30 minutes
+             Government will ask questions to the Offeror
+             and the Offeror responds.
+
+                                                                                 Page 5 of 9
+                              RFP 70CMSW27R00000002
+              Attachment B – Instructions to Offerors & Evaluation Criteria
+                Source Selection Information – See RFO 2.101 and 3.104
+        6       The Offeror departs.                            Not specified
+
+8.2. Factor 2 – Key Personnel
+     The Offeror shall identify proposed key personnel and provide resumes for Key
+     Personnel. The Program Manager, Consultant, Consultant II, and all of the Accountant III
+     are designated as Key Personnel for the Task Order. The resumes should include the
+     requisite experience and education to fulfill the requirements of the PWS. The
+     Government must approve changes to the persons selected for these positions. The
+     minimum qualifications for Key Personnel are identified in the PWS.
+
+    The resumes shall include a description of the technical experience, capability, and
+    professional certifications for the Key Personnel proposed for the project. Descriptions
+    shall address such items as the Individual Name, position for which the personnel is
+    being proposed with the percentage of their time, individual’s background, education
+    (Year, Degree, Institution, Subject Area), work experience, Certifications or certificates
+    obtained that are important/relevant to the position proposed, Company Affiliation, and
+    Current Location, Current Title, and Position (current employee or contingent hire).
+
+    Key Personnel Certification: Offerors shall provide the following certification: “I certify
+    that each individual proposed as Key Personnel was contacted after the issue date of the
+    solicitation and that each individual has confirmed that they are available for contract
+    performance.” Resumes must be signed and dated by the employee and a corporate
+    executive (individual authorized to sign on behalf of the company). If proposed Key
+    Personnel are not currently in the employment of the Offeror, a written agreement from
+    the potential employee to work will be part of the technical proposal and must be signed
+    by the employee and the corporate executive. This agreement will not count towards the
+    2-page limit.
+
+    NOTE*** If the proposed Key Personnel change before award, the Offeror would need
+    to update its proposal which could lead to elimination from competition.
+
+8.3. Factor 3 – Price
+     The price proposal shall include:
+
+    a) Offerors shall submit prices for the base and option years by completion of
+       Attachment D – Pricing Spreadsheet. Prices must be final and must not contain
+       contingencies or conditions.
+
+    b) Offerors shall fill in and sign the SF1449 and any amendments.
+
+    c) The One Acquisition Solution for Integrated Services plus (OASIS+) Contract Access
+       Fee (CAF) CLIN for this Task Order is 0.15%.
+
+
+
+                                                                                     Page 6 of 9
+                                 RFP 70CMSW27R00000002
+                 Attachment B – Instructions to Offerors & Evaluation Criteria
+                   Source Selection Information – See RFO 2.101 and 3.104
+   8.4. Cover Letter
+        In your written submission, please provide the following information in your cover
+        letter:
+
+        a) Name of Offeror
+        b) OASIS+ Small Business Contract Number
+        c) Tax Identification Number (TIN)
+        d) Unique Entity ID (UEI)
+        e) North American Industrial Classification System (NAICS) Code
+        f) Point of Contact Name
+        g) Point of Contact email address
+        h) Point of Contact telephone number
+        i) Complete business mailing address
+        j) A list of all subcontractors (if applicable)
+
+9. Evaluation Criteria
+   The Government will evaluate proposals, to include option periods, against specific
+   evaluation criteria and award to the Offeror whose proposal represents the best value using
+   trade-offs (as defined in RFO 2.101). The evaluation criteria consists of the following
+   Factors: (1) Technical Approach, (2) Key Personnel, and (3) Price. Factors 1 and 2 are equal,
+   but individually, are more important than Factor 3. All non-price evaluation factors, when
+   combined, are significantly more important than price.
+   In the event that two or more proposals are determined not to have any substantial technical
+   differences (i.e., are technically equivalent), price becomes the determining factor, and award
+   may be made to the lower priced proposal. In the event that proposals are not technically
+   equal, award may be made to other than the Offeror with the lowest priced proposal, if the
+   Government determines that a price premium is warranted due to technical merit. The
+   Government may also award to other than the highest technically rated proposal, if the
+   Government determines that a price premium is not warranted.
+
+   Award may also be made based on initial proposals without additional interactions. Offerors
+   are therefore cautioned that each initial proposal should contain the Offeror’s most
+   competitive terms. The right to conduct discussions, if deemed necessary by the Government,
+   is reserved. No alternate proposals will be accepted. No proposal cost shall be reimbursed.
+
+   9.1. Factors 1 Technical Approach
+        Factor 1 will be evaluated based on the vendor’s oral presentation
+
+        Evaluation Factor 1:
+
+        Technical Approach will be evaluated based on the Oral Presentation.
+
+
+
+                                                                                      Page 7 of 9
+                              RFP 70CMSW27R00000002
+             Attachment B – Instructions to Offerors & Evaluation Criteria
+                Source Selection Information – See RFO 2.101 and 3.104
+    More specifically, the Government will assess the Offeror’s Technical Approach and
+    Capabilities by evaluating:
+    1) Proven technical expertise and capability across core functional areas outlined in the
+       SOW, including accounting support (reimbursables), payroll administration, Fund
+       Balance with Treasury (FBWT), financial statements and footnote disclosures,
+       intragovernmental transactions, budgetary accounting, and comprehensive property
+       management (all asset classes), and SFFAS54.
+
+
+    2) Demonstrated depth of understanding of the SOW’s objectives and specific tasks,
+       reflected through a thorough, creative, and feasible planned execution strategy for
+       the project.
+
+
+    3) Evidence of sound, specific methodologies, and techniques for completing discrete
+       tasks, including quality assurance, customer service delivery, and the adequacy of
+       cleared personnel as demonstrated through the proposal and oral presentation.
+
+
+    4) Comprehensive knowledge and application of Federal Accounting Standards, the
+       United States Standard General Ledger (USSGL), Federal Managers’ Financial
+       Integrity Act (FMFIA), Federal Financial Management Improvement Act (FFMIA,
+       GAAP, FASAB standards, Treasury Financial Manual (TFM), and Office of
+       Management and Budget (OMB) circulars and policies.
+
+
+    5) Qualifications, depth of experience, and availability of proposed key personnel,
+       specifically including a dedicated United States Standard General Ledger (USSGL)
+       Subject Matter Expert (SME), the Program Manager. Evaluation will assess their
+       demonstrated expertise in federal transactional level accounting, as well as their
+       familiarity with common business software as outlined in the SOW.
+
+
+    6) Ability to anticipate potential operational and technical problem areas, offer creative
+       and feasible solutions, and drive innovation through the application of automation
+       and the future integration of new processes and technology enhancements. This
+       includes the Offeror's realistic understanding of logistics, scheduling, and risk
+       management strategies.
+
+
+9.2. Evaluation Factor 2:
+
+    Key Personnel will each be evaluated in accordance with the qualifications listed in the
+    PWS, utilizing confidence ratings as per the table below.
+
+    Factor 1 and Factor 2 will be assigned a separate confidence rating.
+
+
+                                                                                   Page 8 of 9
+                              RFP 70CMSW27R00000002
+              Attachment B – Instructions to Offerors & Evaluation Criteria
+                Source Selection Information – See RFO 2.101 and 3.104
+    The Government will assess its level of confidence that the contractor will successfully
+    perform the requirements based on their written submission and oral presentation to this
+    RFP. The confidence rating will be assigned using an on-the-spot consensus after each
+    oral presentation.
+
+    The evaluation of Factor 1 and Factor 2 will be conducted utilizing a rating scale of
+    “High Confidence,” “Some Confidence,” and “Low Confidence,” representing the
+    Government’s confidence that the Offeror understands the requirement and will be
+    successful in performing the work.
+
+     Rating               Definition
+     High Confidence      The Government has high confidence that the Offeror
+                          understands the requirement, has proposed a sound approach, and
+                          will most likely be successful in performing the contract.
+     Some Confidence      The Government has some confidence that the Offeror
+                          understands the requirement, has proposed a sound approach, and
+                          will likely be successful in performing the contract.
+     Low Confidence       The Government has low confidence that the Offeror understands
+                          the requirement, has proposed a marginally sound approach, and
+                          may likely not be successful in performing the contract.
+
+9.3.Factor 3 (Price)
+    The Government will evaluate the total of each Offeror’s proposed prices (including
+    options) to determine if the prices are fair and reasonable for the work to be performed.
+    The Government expects to receive price competition through the submission of price
+    proposals from multiple Offerors. The price evaluation will be based upon combining
+    the base period with all of the option periods. Fair and reasonableness will be determined
+    through competition and comparison to the Independent Government Cost Estimate.
+
+    The price proposal shall include the following:
+
+    The sum of the CLIN breakdown shall equal the CLIN price. Identify the proposed
+    Personnel and their corresponding labor category.
+
+    As part of the price evaluation, the Government will evaluate the “Option to Extend
+    Services” under RFO Clause 52.217-8 by adding one-half of the Offeror’s final option
+    year price to the Offeror’s total price. However, the Government may exercise this
+    clause at the end of the current period of performance in the event the final option period
+    is not exercised. In this case, the pricing under the current period of performance will be
+    used. Please note that the Offeror’s total price should only include the base period and all
+    option periods. Offerors shall not submit a price for the potential six-month extension of
+    services period.
+
+
+
+                                                                                    Page 9 of 9
+
