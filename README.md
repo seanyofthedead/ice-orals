@@ -3,7 +3,7 @@
 Working repo for Team Empirical's ICE OFM orals (12/16/2026). Edit the scripts as markdown, then run the compliance gates and rebuild the script and deck notes.
 
 ```
-current/   latest: team-deck.pptx (28 slides, no boneyard, Sean's notes), team-script-v48.docx, sean-script-v48-reading.docx, sean-script-v48-paste.docx/.html
+current/   latest: team-deck.pptx (28 slides, no boneyard, Sean's notes), team-script-v49.docx, sean-script-v49-plain.docx
 source/    PWS, ITO (+ .txt for agents), Copilot analysis 12/14, team script 12/13 with comments, transcripts
 scripts/   one .md per slide section, every presenter (front matter: presenter, deck slide, target)
 tools/     build.py, rules.json (required/banned phrases), requirements.txt
@@ -18,7 +18,7 @@ pip install -r tools/requirements.txt
 python tools/build.py --check        # hard gates: section times, 60:00 total, required PWS/ITO phrases
 python tools/build.py --only Sean    # build/team-script.docx, build/script-Sean.docx, build/team-deck-with-notes.pptx
 ```
-Sean's sections are color-layered: red always, yellow on a yellow signal, green in full. Red must fit the target. Teammates' sections are plain until someone layers them. Words-per-minute rates are in `tools/rules.json`: Sean's is 115, and teammates' are estimated from their 12/13 self-timings. Recalibrate them from stopwatch runs.
+All sections are plain spoken text, one version each, and must fit their targets (Sean, 12/14). Layer markup ([[Y:]]/[[G:]]) is still supported if the team asks for it. Words-per-minute rates are in `tools/rules.json`: Sean's is 115, and teammates' are estimated from their 12/13 self-timings. Recalibrate them from stopwatch runs.
 
 ## Freshness (read this)
 - Sean's sections (08, 11, 27, and his intro paragraph) are v45 plain from 12/14, and each fits its target.

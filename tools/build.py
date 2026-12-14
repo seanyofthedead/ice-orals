@@ -122,6 +122,8 @@ def shade(run, fill):
 
 def times_line(s):
     e = s["est"]
+    if abs(e["red"] - e["green"]) < 0.5:
+        return f"Time {fmt(e['red'])} | target {s['target']}"
     return f"Red {fmt(e['red'])} | Yellow {fmt(e['yellow'])} | Green {fmt(e['green'])} | target {s['target']}"
 
 
@@ -138,7 +140,8 @@ def write_paste(secs, path, title):
     """Word built-in highlights (survive paste into Word Online in Edge/Chrome); red = white text. Plus .html."""
     d = doc(title, 13)
     H = [f"<!DOCTYPE html><html><head><meta charset='utf-8'><title>{html.escape(title)}</title><style>body{{font-family:Calibri,Arial,sans-serif;font-size:13pt;max-width:800px;margin:24px auto;line-height:1.5}}</style></head><body><h2>{html.escape(title)}</h2>"]
-    for l, t in (("R", "RED: read only red"), ("Y", "YELLOW: read red + yellow"), ("G", "GREEN: read everything")):
+    colored = any(l in HL for s in secs for p in s["paras"] for l, _ in p)
+    for l, t in ((("R", "RED: read only red"), ("Y", "YELLOW: read red + yellow"), ("G", "GREEN: read everything")) if colored else ()):
         r = d.add_paragraph().add_run(t); r.font.highlight_color = HL[l]
         if l == "R":
             r.font.color.rgb = RGBColor(255, 255, 255)
@@ -167,9 +170,10 @@ def write_paste(secs, path, title):
 def write_reading(secs, path, title):
     """Large print, soft colors, one section per page, for reading at the podium/camera."""
     d = doc(title, 15)
-    p = d.add_paragraph()
-    for l, t in (("R", "Pink = always say (red signal). "), ("Y", "Yellow = add on yellow. "), ("G", "Green = add on green (full).")):
-        shade(p.add_run(t), SHADE[l])
+    if any(l in SHADE for s in secs for p in s["paras"] for l, _ in p):
+        p = d.add_paragraph()
+        for l, t in (("R", "Pink = always say (red signal). "), ("Y", "Yellow = add on yellow. "), ("G", "Green = add on green (full).")):
+            shade(p.add_run(t), SHADE[l])
     for i, s in enumerate(secs):
         if i:
             d.add_page_break()
