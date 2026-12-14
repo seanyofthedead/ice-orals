@@ -71,7 +71,7 @@ Deck slide numbers are positions in `current/team-deck.pptx`. They differ from t
   - Melissa's Self-I story is OK to tell.
   - Keep "Once ICE grants access" and "no new technology to propose".
   - Close Innovation with "Ready now. Steady service. Proven results." This is Gary's cue.
-- **Jennifer**: the capability areas. She swapped FEMA for the FBI on 1A Experience (FBI wording still needs to be checked against her current script). Her CA2 and CA3 handoff lines still name Sean and need updating.
+- **Jennifer**: the capability areas. She swapped FEMA for the FBI on 1A Experience. Her 12/14 call: FBI is the strongest BPR case (law enforcement, like ICE); say reimbursable agreement automation in Python with its time saved, plus G-Invoicing implementation and automated accrual estimates and entries; keep USCIS brief (Gary ends the deck with USCIS). Her CA2 and CA3 handoff lines still name Sean and need updating.
 - **Melissa**: now owns CA2 Experience and CA3 Understanding. She's updating the XL tracker.
 - **Crystal** (PM): Task 1B Understanding and Approach (five steps: Obtain, Validate, Process, Report, Preserve), staffing, phase-in. Her line into Innovation: "Next, Sean will talk about our impressive innovations."
 - **Gary** (CEO): runs the slides, closing, assumptions, and the timing emojis.
