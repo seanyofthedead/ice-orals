@@ -6,17 +6,17 @@ title: "CA 1 Task 1A BPR, Demonstrated Experience"
 presenter: "Sean"
 target: "2:30"
 write_notes: true
-source: "v49 (12/14), Sean"
+source: "v51 (12/14), Sean, per Jennifer call 12/14: FBI is the centerpiece"
 original_heading: "Slide 6 – CA 1, Task 1A, Demonstrated Experience (Sean) (Target (02:30)) (2:04)"
 ---
 
 Here's what that BPR approach has already delivered, starting with FR&A. Because we're on the ground with FR&A every day, we see where the manual work is.
 
-For FR&A, our team assessed 81 current-state processes, developed 9 FFMS system change requests, and automated 2 Excel-based processes. Processing times dropped from days to minutes, saving nearly 200 labor hours a year. And we keep finding the next ones as FR&A's work changes.
+For FR&A, our team assessed 81 current-state processes, developed 9 FFMS system change requests, and automated 2 Excel-based processes. Processing times dropped from days to minutes, saving nearly 200 labor hours a year.
 
-At USCIS, our team led BPR and financial modernization, from current-state assessment to future-state design, delivering more than 70 financial management solutions that centralized data and improved transparency, auditability and decision-making. One example: we moved reconciliation and reporting off Microsoft Access onto Databricks, with automated data quality checks built in. USCIS is in the same FSM deployment group as ICE, so those lessons carry straight over.
+At USCIS, in the same FSM deployment group as ICE, our team led BPR from current-state assessment to future-state design, delivering more than 70 financial management solutions that improved auditability and decision-making. One example: we moved reconciliation and reporting off Microsoft Access onto Databricks, with automated data quality checks built in.
 
-At the FBI, we automated reimbursable agreement billing and collections, using Python, cutting processing time 98 percent, from three hours to six minutes. Reimbursables are a core OFM function, so that result applies directly to ICE.
+Our strongest BPR story is the FBI, a law enforcement agency like ICE. We automated reimbursable agreement billing and collections using Python, cutting processing time 98 percent, from three hours to six minutes. And that wasn't our only FBI work. We implemented G-Invoicing across agencies, a multi-year effort, and we automated accrual estimates and entries. Reimbursable agreements, G-Invoicing and accrual entries are all tasks in your PWS, so these results apply directly to ICE.
 
 In every redesign, we check the accounting against USSGL, the Treasury Financial Manual and OMB A-123 controls before it goes live. With ICE moving to SAP S/4HANA, we'll expand BPR across more FR&A processes to find impacts early, and use automation and AI to spot anomalies and improve data quality.
 

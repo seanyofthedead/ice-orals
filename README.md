@@ -3,7 +3,7 @@
 Working repo for Team Empirical's ICE OFM orals (12/16/2026). Edit the scripts as markdown, then run the compliance gates and rebuild the script and deck notes.
 
 ```
-current/   latest: team-deck.pptx (28 slides, no boneyard, Sean's notes), team-script-v49.docx, sean-script-v49-plain.docx
+current/   latest: team-deck.pptx (28 slides, no boneyard, Sean's notes), team-script-v52.docx, sean-script-v52-plain.docx, sean-script-v52-paste.html
 source/    PWS, ITO (+ .txt for agents), Copilot analysis 12/14, team script 12/13 with comments, transcripts
 scripts/   one .md per slide section, every presenter (front matter: presenter, deck slide, target)
 tools/     build.py, rules.json (required/banned phrases), requirements.txt
@@ -21,7 +21,7 @@ python tools/build.py --only Sean    # build/team-script.docx, build/script-Sean
 All sections are plain spoken text, one version each, and must fit their targets (Sean, 12/14). Layer markup ([[Y:]]/[[G:]]) is still supported if the team asks for it. Words-per-minute rates are in `tools/rules.json`: Sean's is 115, and teammates' are estimated from their 12/13 self-timings. Recalibrate them from stopwatch runs.
 
 ## Freshness (read this)
-- Sean's sections (08, 11, 27, and his intro paragraph) are v45 plain from 12/14, and each fits its target.
+- Sean's sections (08, 11, 27, and his intro paragraph) are plain from 12/14, and each fits its target. Innovation (27) is v50: Gary's framing "these are the apps you have that we'll use to create your tools" (1:50). 1A Experience (08) is v51 (2:10): FBI is the centerpiece per Jennifer (reimbursable agreement automation in Python, plus G-Invoicing and accrual automation); USCIS kept brief. Deck slide 9 FBI card text updated to match.
 - **Every teammate's section comes from the 12/13 team script.** It doesn't include their edits since then, the Copilot changes, Jennifer's FBI slide text, or Melissa's 12/14 updates. Pull the latest from the shared doc before editing their sections.
 - Teammates' files may include coaching notes or old drafts mixed in with spoken text, so their estimated times may be off until those lines are cleaned up or marked with `>`.
 - Section 19 (CA3 FEMA/USCIS part) still has Sean's old text, and no presenter is assigned.
