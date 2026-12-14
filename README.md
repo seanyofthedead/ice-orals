@@ -3,7 +3,7 @@
 Working repo for Team Empirical's ICE OFM orals (12/16/2026). Edit the scripts as markdown, then run the compliance gates and rebuild the script and deck notes.
 
 ```
-current/   latest: team-deck.pptx (28 slides, no boneyard, Sean's notes), team-script-v51.docx, sean-script-v51-plain.docx, sean-script-v51-paste.html
+current/   latest: team-deck.pptx (28 slides, no boneyard, Sean's notes), team-script-v52.docx, sean-script-v52-plain.docx, sean-script-v52-paste.html
 source/    PWS, ITO (+ .txt for agents), Copilot analysis 12/14, team script 12/13 with comments, transcripts
 scripts/   one .md per slide section, every presenter (front matter: presenter, deck slide, target)
 tools/     build.py, rules.json (required/banned phrases), requirements.txt
