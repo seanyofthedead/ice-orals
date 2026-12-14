@@ -1,27 +1,36 @@
 #!/usr/bin/env python3
-"""Build the plain team script and deck notes from scripts/*.md, with compliance gates.
+"""Build scripts and deck notes from scripts/*.md, with compliance gates.
 
 Usage:
-  python tools/build.py               # gates + build/team-script.docx + build/team-deck-with-notes.pptx
+  python tools/build.py               # gates + build/ outputs for the whole team
+  python tools/build.py --only Sean   # also Sean's reading + paste versions (includes his intro)
   python tools/build.py --check       # gates only (exit 1 on any FAIL)
-  python tools/build.py --only Sean   # also writes build/script-Sean.docx
 
-Hard gates (FAIL):
-  1. each timed section's estimated time <= its target
-  2. total of timed sections <= total_limit (60:00; introductions excluded per ITO)
-  3. every required PWS/ITO phrase in tools/rules.json is spoken in its section
-Soft check (WARN): banned style words.
+Markup (body below the --- front matter):
+  layered: true  -> unmarked text is RED (always spoken); [[Y:...]] add on yellow; [[G:...]] full/green only
+  layered: false -> unmarked text is plain (teammates' unlayered text); [[R:..]]/[[Y:..]]/[[G:..]] still honored
+  > text         -> cue/note: not spoken, not timed, not written to notes
+  blank line     -> new paragraph
 
-Markdown body: plain spoken text, blank line between paragraphs.
-Lines starting with '>' are cues/notes: not spoken, not timed, not written to notes.
+Hard gates (FAIL): RED time <= target per timed section; RED total <= total_limit (intros excluded per ITO);
+every required phrase in tools/rules.json present in the RED text. Banned style words = WARN.
+Timing signal during the run: Gary posts green/yellow/red emojis; read GREEN (all), YELLOW (red+yellow) or RED only.
 """
-import json, re, sys, argparse, pathlib
+import json, re, sys, html, argparse, pathlib
 from docx import Document
-from docx.shared import Pt, Inches
+from docx.shared import Pt, Inches, RGBColor
+from docx.enum.text import WD_COLOR_INDEX
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RULES = json.loads((ROOT / "tools/rules.json").read_text())
 WPM = RULES["wpm_by_presenter"]
+TOK = re.compile(r"\[\[([RYG]):(.*?)\]\]", re.S)
+LEVELS = (("red", "RN"), ("yellow", "RYN"), ("green", "RYGN"))
+HL = {"R": WD_COLOR_INDEX.RED, "Y": WD_COLOR_INDEX.YELLOW, "G": WD_COLOR_INDEX.BRIGHT_GREEN}
+SHADE = {"R": "F4B6C2", "Y": "FFE699", "G": "C6EFCE"}
+CSS = {"R": "background-color:#FF0000;color:#FFFFFF", "Y": "background-color:#FFFF00", "G": "background-color:#00FF00", "N": ""}
 
 
 def secs_of(t):
@@ -31,6 +40,18 @@ def secs_of(t):
 
 def fmt(s):
     return "%d:%02d" % divmod(round(s), 60)
+
+
+def parse_block(block, base):
+    frags, pos = [], 0
+    for m in TOK.finditer(block):
+        if m.start() > pos:
+            frags.append((base, block[pos:m.start()]))
+        frags.append((m.group(1), m.group(2)))
+        pos = m.end()
+    if pos < len(block):
+        frags.append((base, block[pos:]))
+    return frags
 
 
 def load():
@@ -44,63 +65,124 @@ def load():
         meta["deck_slide"] = int(meta["deck_slide"])
         meta["write_notes"] = meta.get("write_notes") == "true"
         meta["count_time"] = meta.get("count_time", "true") != "false"
-        blocks = [b.strip() for b in re.split(r"\n\s*\n", body.strip()) if b.strip()]
-        meta["paras"] = [(b.startswith(">"), b.lstrip("> ").strip() if b.startswith(">") else " ".join(b.split())) for b in blocks]
-        meta["spoken"] = " ".join(t for cue, t in meta["paras"] if not cue)
-        rate = next((v for k, v in WPM.items() if k != "default" and k.lower() in meta["presenter"].lower()), WPM["default"])
-        meta["words"] = len(meta["spoken"].split())
-        meta["est"] = meta["words"] / rate * 60
-        meta["rate"] = rate
+        layered = meta.get("layered") == "true"
+        paras = []
+        for b in [b.strip() for b in re.split(r"\n\s*\n", body.strip()) if b.strip()]:
+            if b.startswith(">"):
+                paras.append([("CUE", b.lstrip("> ").strip())])
+            else:
+                paras.append(parse_block(" ".join(b.split()) if not TOK.search(b) else b.replace("\n", " "), "R" if layered else "N"))
+        meta["paras"] = paras
+        meta["rate"] = next((v for k, v in WPM.items() if k != "default" and k.lower() in meta["presenter"].lower()), WPM["default"])
+        meta["text"] = {lvl: text(paras, keep) for lvl, keep in LEVELS}
+        meta["est"] = {lvl: len(t.split()) / meta["rate"] * 60 for lvl, t in meta["text"].items()}
         out.append(meta)
     return out
 
 
+def text(paras, keep):
+    return "\n\n".join(" ".join("".join(x for l, x in p if l in keep).split()) for p in paras if p[0][0] != "CUE" and "".join(x for l, x in p if l in keep).strip())
+
+
 def gates(secs):
-    fails = 0
-    print(f"{'section':32} {'presenter':10} {'wpm':>4} {'words':>5} {'est':>6} {'target':>7}  result")
-    total = 0
+    fails, total = 0, 0
+    print(f"{'section':30} {'presenter':10} {'target':>7} {'red':>6} {'yellow':>7} {'green':>6}  result (red vs target)")
     for s in secs:
-        tgt = secs_of(s["target"])
-        res = ""
+        tgt, e = secs_of(s["target"]), s["est"]
         if not s["count_time"]:
             res = "not counted"
         elif tgt is None:
             res = "no target"
-        elif s["est"] > tgt:
-            res = f"FAIL +{fmt(s['est'] - tgt)}"; fails += 1
+        elif e["red"] > tgt:
+            res = f"FAIL +{fmt(e['red'] - tgt)}"; fails += 1
         else:
-            res = f"ok (-{fmt(tgt - s['est'])})"
+            res = f"ok (-{fmt(tgt - e['red'])})"
         if s["count_time"]:
-            total += s["est"]
-        print(f"{s['id']:32} {s['presenter'][:10]:10} {s['rate']:>4} {s['words']:>5} {fmt(s['est']):>6} {s['target'][:7]:>7}  {res}")
-        low = s["spoken"].lower()
-        miss = [r for r in RULES["required"].get(s["id"], []) if r.lower() not in low]
+            total += e["red"]
+        print(f"{s['id']:30} {s['presenter'][:10]:10} {s['target'][:7]:>7} {fmt(e['red']):>6} {fmt(e['yellow']):>7} {fmt(e['green']):>6}  {res}")
+        red = s["text"]["red"].lower()
+        miss = [r for r in RULES["required"].get(s["id"], []) if r.lower() not in red]
         if miss:
-            fails += 1; print(f"   FAIL missing required: {miss}")
-        bad = [b for b in RULES["banned_everywhere"] if b.lower() in low]
+            fails += 1; print(f"   FAIL red text missing required: {miss}")
+        bad = [b for b in RULES["banned_everywhere"] if b.lower() in s["text"]["green"].lower()]
         if bad:
             print(f"   WARN style words: {bad}")
     lim = secs_of(RULES["total_limit"])
-    flag = "ok" if total <= lim else f"FAIL +{fmt(total - lim)}"
     if total > lim:
         fails += 1
-    print(f"\nTOTAL timed sections: {fmt(total)} / limit {RULES['total_limit']}  {flag}")
+    print(f"\nTOTAL (red, timed sections): {fmt(total)} / {RULES['total_limit']}  {'ok' if total <= lim else 'FAIL +' + fmt(total - lim)}")
     print(f"{fails} FAIL(s)")
     return fails
 
 
-def write_docx(secs, path, title):
+def shade(run, fill):
+    rPr = run._r.get_or_add_rPr(); s = OxmlElement("w:shd")
+    s.set(qn("w:val"), "clear"); s.set(qn("w:color"), "auto"); s.set(qn("w:fill"), fill); rPr.append(s)
+
+
+def times_line(s):
+    e = s["est"]
+    return f"Red {fmt(e['red'])} | Yellow {fmt(e['yellow'])} | Green {fmt(e['green'])} | target {s['target']}"
+
+
+def doc(title, size):
     d = Document()
     for sec in d.sections:
         sec.left_margin = sec.right_margin = Inches(0.8)
-    d.styles["Normal"].font.name = "Calibri"; d.styles["Normal"].font.size = Pt(13)
+    d.styles["Normal"].font.name = "Calibri"; d.styles["Normal"].font.size = Pt(size)
     d.add_heading(title, 1)
+    return d
+
+
+def write_paste(secs, path, title):
+    """Word built-in highlights (survive paste into Word Online in Edge/Chrome); red = white text. Plus .html."""
+    d = doc(title, 13)
+    H = [f"<!DOCTYPE html><html><head><meta charset='utf-8'><title>{html.escape(title)}</title><style>body{{font-family:Calibri,Arial,sans-serif;font-size:13pt;max-width:800px;margin:24px auto;line-height:1.5}}</style></head><body><h2>{html.escape(title)}</h2>"]
+    for l, t in (("R", "RED: read only red"), ("Y", "YELLOW: read red + yellow"), ("G", "GREEN: read everything")):
+        r = d.add_paragraph().add_run(t); r.font.highlight_color = HL[l]
+        if l == "R":
+            r.font.color.rgb = RGBColor(255, 255, 255)
+        H.append(f"<p><span style='{CSS[l]}'>{t}</span></p>")
     for s in secs:
-        d.add_heading(f"Slide {s['slide_label']}: {s['title']} ({s['presenter']}) target {s['target']}, est. {fmt(s['est'])}", 2)
-        for cue, t in s["paras"]:
-            p = d.add_paragraph()
-            r = p.add_run(t)
-            r.italic = cue
+        head = (f"Slide {s['slide_label']}: " if s["slide_label"] != "Intro" else "") + f"{s['title']} ({s['presenter']})"
+        d.add_heading(head, 2); d.add_paragraph(times_line(s))
+        H.append(f"<h3>{html.escape(head)}</h3><p>{times_line(s)}</p>")
+        for p in s["paras"]:
+            par, hp = d.add_paragraph(), []
+            for l, x in p:
+                r = par.add_run(x)
+                if l == "CUE":
+                    r.italic = True; hp.append(f"<i>{html.escape(x)}</i>"); continue
+                if l in HL:
+                    r.font.highlight_color = HL[l]
+                if l == "R":
+                    r.font.color.rgb = RGBColor(255, 255, 255)
+                hp.append(f"<span style='{CSS[l]}'>{html.escape(x)}</span>")
+            H.append("<p>" + "".join(hp) + "</p>")
+    H.append("</body></html>")
+    d.save(path)
+    pathlib.Path(str(path).replace(".docx", ".html")).write_text("\n".join(H), encoding="utf-8")
+
+
+def write_reading(secs, path, title):
+    """Large print, soft colors, one section per page, for reading at the podium/camera."""
+    d = doc(title, 15)
+    p = d.add_paragraph()
+    for l, t in (("R", "Pink = always say (red signal). "), ("Y", "Yellow = add on yellow. "), ("G", "Green = add on green (full).")):
+        shade(p.add_run(t), SHADE[l])
+    for i, s in enumerate(secs):
+        if i:
+            d.add_page_break()
+        d.add_heading((f"Slide {s['slide_label']}: " if s["slide_label"] != "Intro" else "") + s["title"], 2)
+        d.add_paragraph(times_line(s)).runs[0].bold = True
+        for para in s["paras"]:
+            q = d.add_paragraph(); q.paragraph_format.space_after = Pt(10); q.paragraph_format.line_spacing = 1.3
+            for l, x in para:
+                r = q.add_run(x)
+                if l == "CUE":
+                    r.italic = True
+                elif l in SHADE:
+                    shade(r, SHADE[l])
     d.save(path)
 
 
@@ -110,11 +192,25 @@ def write_notes(secs, out):
     by = {}
     for s in secs:
         if s["write_notes"]:
-            by.setdefault(s["deck_slide"], []).append("\n\n".join(t for cue, t in s["paras"] if not cue))
+            by.setdefault(s["deck_slide"], []).append(s["text"]["green"])
     for n, texts in by.items():
         prs.slides[n - 1].notes_slide.notes_text_frame.text = "\n\n".join(texts)
     prs.save(out)
     return sorted(by)
+
+
+def presenter_sections(secs, name):
+    """A presenter's sections, plus their own paragraph from the introductions."""
+    out = []
+    for s in secs:
+        if s["id"].startswith("00-intro"):
+            mine = [p for p in s["paras"] if any(name.lower() in x.lower() and "i'm" in x.lower() for _, x in p[:1])]
+            if mine:
+                out.append(dict(s, title="Opening introduction (not timed)", slide_label="Intro", presenter=name, target="untimed",
+                                paras=mine, est={lvl: len(text(mine, keep).split()) / s["rate"] * 60 for lvl, keep in LEVELS}))
+        elif name.lower() in s["presenter"].lower():
+            out.append(s)
+    return out
 
 
 def main():
@@ -127,10 +223,12 @@ def main():
     if a.check:
         sys.exit(1 if fails else 0)
     b = ROOT / "build"; b.mkdir(exist_ok=True)
-    write_docx(secs, b / "team-script.docx", "ICE OFM orals: full team script")
+    write_paste(secs, b / "team-script-paste.docx", "ICE OFM orals: full team script")
     if a.only:
-        write_docx([s for s in secs if a.only.lower() in s["presenter"].lower()], b / f"script-{a.only}.docx", f"ICE OFM orals: {a.only}'s script")
-    print("deck notes written for deck slides", write_notes(secs, b / "team-deck-with-notes.pptx"))
+        mine = presenter_sections(secs, a.only)
+        write_reading(mine, b / f"script-{a.only}-reading.docx", f"{a.only}'s script: read by timing signal")
+        write_paste(mine, b / f"script-{a.only}-paste.docx", f"{a.only}'s script (paste-friendly)")
+    print("deck notes (green text) written for deck slides", write_notes(secs, b / "team-deck-with-notes.pptx"))
     if fails:
         print("NOT COMPLIANT: fix every FAIL before sharing.")
         sys.exit(1)

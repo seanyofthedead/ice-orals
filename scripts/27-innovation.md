@@ -5,12 +5,13 @@ slide_label: "23"
 title: "Innovation"
 presenter: "Sean"
 target: "2:00"
+layered: true
 write_notes: true
-source: "v44 (12/14), Sean"
+source: "v46 (12/14), Sean"
 original_heading: "Slide 23 – Innovation (Sean) (Target (02:00)) (3:01)"
 ---
 
-Across the top are six solutions from our library, built on work proven at other DHS components. We bring the business rules, then adapt and configure each one for your environment.
+[[Y:We don't start from scratch. ]]Across the top are six solutions from our library, built on work proven at other DHS components[[Y: with the same problems ICE has]]. We bring the business rules, then adapt and configure each one for your environment[[G:, however complex it is]].[[Y: Each one takes a job off your team's plate.]]
 
 Fund balance with Treasury: your team starts each difference with the transaction found and a fix drafted.
 
@@ -22,11 +23,11 @@ Eliminations: old Self-I differences worked down before cutover, so fewer carry 
 
 Payroll: each pay period tied to the books, with the evidence saved, once the privacy review is done.
 
-And anomaly watch: a short daily list of unusual transactions, with the reason, so fixes come before close.
+And anomaly watch: a short daily list of unusual transactions, with the reason, so fixes come before close[[Y:, on FFMS today and alongside FSM's own tools after go-live]].
 
-These six run on the approved technology on the left, so there's no new technology to propose. Once ICE grants access, you pick which ones come first.
+These six run on the approved technology on the left, so there's no new technology to propose.[[Y: If an AI feature isn't approved, the solution still runs on rules.]] Once ICE grants access, you pick which ones come first[[Y:, and we adapt and configure them for ICE]].
 
-At ICE OPR, our machine learning forecast cut forecast error from about 20 percent to under 2 percent.
+[[Y:We've done it before. The row below is delivered work. ]]At ICE OPR, our machine learning forecast[[Y:, which I worked on with Chris Tighe and Michele Jekel's Mission Support unit,]] cut forecast error from about 20 percent to under 2 percent[[Y:, and a 48-hour report dropped to under two minutes]].[[Y: At DHS, our team's voucher automation saves an estimated 650 labor hours a year.]][[G: And at USCIS, our analysis flagged about 200 million dollars in obligations likely to close out, for further review.]]
 
 Approved corrections and repeat breaks become new rules, each re-tested and approved by ICE. A person approves every fix. As FSM goes live and DHS approves new AI tools, we'll bring each to you for ICE's approval, within DHS headquarters requirements.
 

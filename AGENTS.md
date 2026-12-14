@@ -8,12 +8,14 @@ Orals are Wed 12/16/2026, with a 60-minute hard limit. The panel (Jackie, Rob, T
 - Run `python tools/build.py --check` after every edit. Exit code 1 means the script isn't compliant.
 - `python tools/build.py` writes `build/team-script.docx` and `build/team-deck-with-notes.pptx`. Add `--only Sean` to also get his script. To promote a build, copy it to `current/` and move the old file to `archive/`.
 - Keep one section per file. The front matter (presenter, deck_slide, target, write_notes, count_time) drives the gates.
-- There are no color-coded versions. Each section has ONE script, and it must fit its target.
+- Color layers are back (12/14). In `layered: true` files, unmarked text is RED and is always spoken. `[[Y:...]]` is added on a yellow signal and `[[G:...]]` only in the full green version. In `layered: false` files, unmarked text is plain and `[[R:..]]`, `[[Y:..]]` and `[[G:..]]` still work. Put the leading space or comma inside the marker.
+- Red alone must read cleanly, fit the target and contain every required phrase. Yellow and green only add to it.
+- `--only NAME` writes `build/script-NAME-reading.docx` (large print, soft colors) and `build/script-NAME-paste.docx` + `.html` (Word built-in highlights; red has white text, so it pastes into Word Online in Edge).
 
 ## Compliance gates (hard: FAIL blocks sharing)
-1. **Section time.** The estimated time must be at or under the section's `target`. The estimate is words divided by the presenter's words per minute in `tools/rules.json`. Update those rates after each stopwatch rehearsal.
-2. **Total time.** All timed sections must add up to 60:00 or less. Introductions are excluded, because the ITO timing table lists them as "Not specified" and gives the presentation a 60-minute limit. The 15-minute Government Q&A window doesn't count.
-3. **Required phrases.** Every PWS/ITO phrase listed in `tools/rules.json` for a section must be spoken in it.
+1. **Section time.** The RED estimated time must be at or under the section's `target`. The estimate is words divided by the presenter's words per minute in `tools/rules.json`. Update those rates after each stopwatch rehearsal.
+2. **Total time.** RED times of all timed sections must add up to 60:00 or less. Introductions are excluded, because the ITO timing table lists them as "Not specified" and gives the presentation a 60-minute limit. The 15-minute Government Q&A window doesn't count.
+3. **Required phrases.** Every PWS/ITO phrase listed in `tools/rules.json` for a section must be in its RED text.
 - Never trade a required phrase for time. Cut optional words instead.
 - Banned style words are reported as WARN. Fix them in your own sections and flag them to the owner in teammates' sections.
 
