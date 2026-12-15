@@ -3,7 +3,7 @@
 Working repo for Team Empirical's ICE OFM orals (12/16/2026). Edit the scripts as markdown, then run the compliance gates and rebuild the script and deck notes.
 
 ```
-current/   latest: team-deck.pptx (28 slides, no boneyard, Sean's notes), team-script-v61.docx, sean-script-v61-plain.docx, sean-script-v61-paste.html
+current/   latest: team-deck.pptx (28 slides, no boneyard, Sean's notes), team-script-v62.docx, sean-script-v62-plain.docx, sean-script-v62-paste.html
 source/    PWS, ITO (+ .txt for agents), Copilot analysis 12/14, team script 12/13 with comments, transcripts
 scripts/   one .md per slide section, every presenter (front matter: presenter, deck slide, target)
 tools/     build.py, rules.json (required/banned phrases), requirements.txt
@@ -24,6 +24,7 @@ All sections are plain spoken text, one version each, and must fit their targets
 - Sean's sections (08, 11, 27, and his intro paragraph) are plain from 12/14, and each fits its target. Innovation (27) is v50: Gary's framing "these are the apps you have that we'll use to create your tools" (1:50). 1A Experience (08) is v51 (2:10): FBI is the centerpiece per Jennifer (reimbursable agreement automation in Python, plus G-Invoicing and accrual automation); USCIS kept brief. Deck slide 9 FBI card text updated to match.
 - **Every teammate's section comes from the 12/13 team script.** It doesn't include their edits since then, the Copilot changes, Jennifer's FBI slide text, or Melissa's 12/14 updates. Pull the latest from the shared doc before editing their sections.
 - Teammates' files may include coaching notes or old drafts mixed in with spoken text, so their estimated times may be off until those lines are cleaned up or marked with `>`.
+- v62 (12/15): Melissa and Jennifer edits from the shared team script: "the PWS calls Super Intelligence" (PWS 21), reimagine-not-automate line, "accounting lines", reuse by other branches; Innovation ends "Gary closes next."; Jennifer handoff into section 19 shortened; intro "collaborated across several internal efforts".
 - v61 (12/14): Innovation script rewritten as one connected story (apps like Databricks as foundation, one integrated tool designed by accountants, control, proof, close), 1:59.
 - v60 (12/14): slide 12 decluttered: example panel attached to the approach box with the 67% proof inside, pain-points strip, risks and controls in one slim strip, Reusable and FSM in the footer, circle wording (FFMS to CARS; Help resolve it).
 - v59 (12/14, Jennifer and Gina email): say "the TFM"; standards order USSGL, FFMIA, the TFM, FMFIA, A-123; Task 1B warm open from Crystal and an accounting-behind-the-automation line; slide 12 table rows follow the PWS order (fund balance, payroll, intragovernmental, eliminations); slide 12 title leads with Team Empirical FM and AI experts (v58).
