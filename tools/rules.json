@@ -22,7 +22,7 @@
       "FBI",
       "reimbursable",
       "USSGL",
-      "Treasury Financial Manual",
+      "TFM",
       "A-123",
       "SAP S/4HANA",
       "Python",
@@ -40,7 +40,7 @@
       "identify, flag and help resolve discrepancies between FFMS and external systems like CARS and TIER",
       "augments, not replaces, human review and decision-making",
       "automate and find efficiencies in fund balance with Treasury, payroll, and intra- and intergovernmental",
-      "Section 21: use-case approval, security and governance",
+      "under the PWS: use-case approval, security and governance",
       "ICE approves before posting",
       "ICE's independent test and evaluation",
       "re-test every change",
@@ -49,14 +49,16 @@
       "traceable, auditable and logged",
       "quality assurance",
       "USSGL",
-      "Treasury Financial Manual",
+      "TFM",
       "FMFIA",
       "FFMIA",
       "A-123",
       "feasible",
       "risks we anticipate",
       "trading-partner data comes in late",
-      "PWS 2.3"
+      "Under the PWS",
+      "PWS calls Super Intelligence",
+      "same six steps for every problem"
     ],
     "27-innovation": [
       "A person approves every fix",
@@ -64,9 +66,18 @@
       "within DHS headquarters requirements",
       "Once ICE grants access",
       "no new technology to propose",
-      "Ready now. Steady service. Proven results.",
+      "proven results",
       "library",
-      "PWS Section 21"
+      "ICE approval under the PWS",
+      "innovative tools",
+      "monitor or suspend",
+      "logged",
+      "one integrated tool"
+    ],
+    "19-ca3-experience-fema-uscis": [
+      "Microsoft Access onto Databricks",
+      "3,200 requirements",
+      "Transformation Plan"
     ]
   },
   "required_note": "Hard gate: every phrase listed for a section must appear in its spoken text. Add entries for teammates' sections (from the PWS/ITO) as they're cleaned up.",

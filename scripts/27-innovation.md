@@ -4,22 +4,18 @@ deck_slide: 27
 slide_label: "23"
 title: "Innovation"
 presenter: "Sean"
-target: "2:00"
+target: "2:16"
 write_notes: true
-source: "v50 (12/14), Sean, per Gary call: apps you have, tools we build"
+source: "v67 (12/15): ELAINE named (Allison), platform vs accounting tools differentiator (Gina); v61 connected story"
 original_heading: "Slide 23 – Innovation (Sean) (Target (02:00)) (3:01)"
 ---
 
-Our innovation is simple. These are the apps you already have, and we'll use them to create your tools. So there's no new technology to propose.
+Our innovation starts with apps you already have, like Databricks, which ICE is building as ELAINE, so there's no new technology to propose. Others build the platform; we build the accounting tools that run on it for OFM. Once ICE grants access, we bring innovative tools from Team Empirical's library, proven at DHS.
 
-On the left are apps ICE already has, like Databricks. Once ICE grants access, we adapt tools from Team Empirical's library, built on work proven at other DHS components.
+We build one integrated tool, not six systems, designed by our accountants to rethink the process, not just automate a spreadsheet. Picture a fund balance with Treasury difference: the tool finds the transaction behind it, drafts the fix, and checks for TIER errors before the GJ posts. The same tool covers intragovernmental, eliminations, payroll after privacy review, and abnormal balances before close. You choose which features come first, and we estimate the effort and test around your close.
 
-On the right are six of those tools. One finds the transaction behind a fund balance with Treasury difference and drafts the fix. One catches TIER errors before a GJ posts. Others cover intragovernmental, eliminations, payroll after privacy review, and a daily list of unusual transactions to check before close.
+You stay in control. A person approves every fix, and every result is logged. Repeat differences become new checks, each re-tested and approved by ICE. We use AI only after ICE approval under the PWS, within DHS headquarters requirements, and ICE can monitor or suspend any tool. As FSM arrives and DHS approves new AI tools, we add them the same way.
 
-You choose what we adapt first, regardless of complexity. We'll estimate the effort and plan testing around your close.
+We've done it before: at ICE OPR, our machine learning cut forecast error from about 20 percent to under 2 percent, and our DHS voucher automation saves an estimated six hundred fifty labor hours a year.
 
-A person approves every fix. Repeat differences become new checks, each re-tested and approved by ICE. We use AI only after ICE approval under PWS Section 21, within DHS headquarters requirements, and ICE can suspend any tool anytime.
-
-And it works. At ICE OPR, our machine learning forecast cut forecast error from about 20 percent to under 2 percent. At DHS, our voucher automation saves an estimated six hundred fifty labor hours a year.
-
-That's what Team Empirical brings to ICE. Ready now. Steady service. Proven results.
+That is what Team Empirical brings to ICE: tools that are ready to be configured to your environment now, with proven results. I'll turn it over to Gary for closing remarks.

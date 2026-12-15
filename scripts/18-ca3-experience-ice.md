@@ -14,4 +14,4 @@ Team Empirical's experience demonstrates a proven ability to execute large-scale
 
 For ICE, our team developed and executed a comprehensive data cleansing and transformation strategy supporting the transition from FFMS to CIBS, resolving beginning balance discrepancies of 8 billion dollars, remediating duplicate transactions, and reclassifying more than 273 million dollars across object codes, subobject codes, and property accounts to improve migration readiness and strengthen data quality.
 
-Sean, my colleague [smile] and one of our expert leaders in AI and innovation, will also share examples of how we've supported FSM efforts at USCIS and FEMA.
+My colleague Sean, who leads our AI and innovation work, will share how we've supported FSM at USCIS and FEMA.
