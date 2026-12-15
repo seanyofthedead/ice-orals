@@ -6,20 +6,20 @@ title: "CA 1 Task 1B, Approach: AI-assisted data reconciliation"
 presenter: "Sean"
 target: "2:45"
 write_notes: true
-source: "v59 Jennifer/Gina email 12/14; v53 (12/14 practice round): approach first, fund balance end to end (Gina, Melissa, Gary)"
+source: "v70 (12/15 rehearsal, Gina): risks = ICE AI approval path we have worked through; audit lens. v59 Jennifer/Gina email 12/14; v53 (12/14 practice round): approach first, fund balance end to end (Gina, Melissa, Gary)"
 original_heading: "Slide 9 – CA 1, Task 1B, Approach (Sean) (Target (02:45)) (4:00)"
 ---
 
-Crystal keeps your data clean; I'm excited to show what we build on it. Here's how we provide AI-assisted data reconciliation. Team Empirical pairs accountants with experts in AI, which the PWS calls Super Intelligence, using the same six steps for every problem.
+Crystal keeps your data clean. Here's how we build on it with AI-assisted data reconciliation. Team Empirical pairs accountants with experts in AI, which the PWS calls Super Intelligence, using the same six steps for every problem.
 
 We Baseline, and you Prioritize. We Approve AI under the PWS: use-case approval, security and governance. We Automate with rules. We Test DHS-approved AI in Databricks, in a parallel run for ICE's independent test and evaluation. We Operate: we monitor it continuously, re-test every change, and you can suspend it anytime.
 
-With our incumbent team, we mapped your pain points. Take fund balance with Treasury: rather than automating today's spreadsheets, we reimagine the process end to end. We identify, flag and help resolve discrepancies between FFMS and external systems like CARS and TIER. Rules match what they can, flagging the rest in real time. Once approved, AI suggests the transaction behind each difference. It augments, not replaces, human review and decision-making.
+Our incumbent team mapped your pain points. Take fund balance with Treasury: rather than automating spreadsheets, we reimagine the process end to end. We identify, flag and help resolve discrepancies between FFMS and external systems like CARS and TIER. Rules match what they can and flag the rest in real time. Once approved, AI suggests the transaction behind each difference. It augments, not replaces, human review and decision-making.
 
-The tool selects the accounting lines and drafts the GJ at the right level, based on the supporting transactions and available funding. It checks the draft against TIER rules, catching errors before DHS TIER, the adjusted trial balance and the DHS consolidated financial statements. ICE approves before posting. That's our quality assurance. It's feasible: at Justice, our tool auto-reconciles about 67 percent of incoming transactions.
+The tool selects the accounting lines and drafts the GJ at the right level, based on the supporting transactions and available funding. It checks the draft against TIER rules before DHS TIER, the adjusted trial balance and the DHS consolidated financial statements. ICE approves before posting. That's our quality assurance. Our people know FM and technology and bring an audit lens: we build for what auditors look for. It's feasible: at Justice, our tool auto-reconciles about 67 percent of incoming transactions.
 
-The same tool helps automate and find efficiencies in fund balance with Treasury, payroll, and intra- and intergovernmental differences, and other branches can use it to pass TIER checks.
+The same tool helps automate and find efficiencies in fund balance with Treasury, payroll, and intra- and intergovernmental differences.
 
-The risks we anticipate: if AI approval runs long, the rules keep running; if trading-partner data comes in late, we flag it for OFM.
+The risks we anticipate, we've worked through before: OCIO's AI intake, the AI repository and DHS reporting. If trading-partner data comes in late, we flag it for OFM.
 
-Every check strengthens internal controls under USSGL, FFMIA, the TFM, FMFIA and A-123. It's traceable, auditable and logged. Under the PWS, they also validate balances before FSM cutover. Melissa shows it in practice next.
+Every check strengthens internal controls under USSGL, FFMIA, the TFM, FMFIA and A-123. It's traceable, auditable and logged. Under the PWS, they also validate balances before FSM cutover. Melissa shows it next.
