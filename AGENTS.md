@@ -71,7 +71,7 @@ Deck slide numbers are positions in `current/team-deck.pptx`. They differ from t
   - Melissa's Self-I story is OK to tell.
   - Keep "Once ICE grants access" and "no new technology to propose".
   - Close Innovation with "Ready to adapt. Steady service. Proven results." (v57, Sean 12/14). This is Gary's cue.
-  - Present Innovation as ONE integrated tool with six features, not six tools/systems (Melissa 12/14). Task 1B: approach first, then one fund balance with Treasury example end to end (Gina 12/14). Name Databricks, not Stella/DHSChat (Melissa 12/14).
+  - Present Innovation as ONE integrated tool with six features, not six tools/systems (Melissa 12/14). Task 1B: approach first, then one fund balance with Treasury example end to end (Gina 12/14). Name ELAINE (ICE's Databricks), not Stella (ICE's chatbot)/DHSChat (Melissa 12/14).
   - He presents the FEMA + USCIS half of CA3 Experience (section 19), after Jennifer's ICE half (confirmed 12/14).
 - **Jennifer**: the capability areas. She swapped FEMA for the FBI on 1A Experience. Her 12/14 call: FBI is the strongest BPR case (law enforcement, like ICE); say reimbursable agreement automation in Python with its time saved, plus G-Invoicing implementation and automated accrual estimates and entries; keep USCIS brief (Gary ends the deck with USCIS). Her CA2 and CA3 handoff lines still name Sean and need updating.
 - **Melissa**: now owns CA2 Experience and CA3 Understanding. She's updating the XL tracker.

@@ -3,7 +3,7 @@
 Working repo for Team Empirical's ICE OFM orals (12/16/2026). Edit the scripts as markdown, then run the compliance gates and rebuild the script and deck notes.
 
 ```
-current/   latest: team-deck.pptx (28 slides, no boneyard, Sean's notes), team-script-v66.docx, sean-script-v66-plain.docx, sean-script-v66-paste.html
+current/   latest: team-deck.pptx (28 slides, no boneyard, Sean's notes), team-script-v67.docx, sean-script-v67-plain.docx, sean-script-v67-paste.html
 source/    PWS, ITO (+ .txt for agents), Copilot analysis 12/14, team script 12/13 with comments, transcripts
 scripts/   one .md per slide section, every presenter (front matter: presenter, deck slide, target)
 tools/     build.py, rules.json (required/banned phrases), requirements.txt
@@ -29,6 +29,7 @@ All sections are plain spoken text, one version each, and must fit their targets
 - v64 (12/15): Task 1B headline worded like the other slide titles (Gina): "Team Empirical’s FM and AI experts apply one proven approach to every reconciliation problem."
 - v65 (12/15): 1A Experience and Innovation headlines in the same pattern: "Team Empirical brings proven transformation methodologies and experienced practitioners who deliver measurable results for ICE, DHS Components and the FBI." / "Team Empirical builds one integrated tool on the apps you already have."
 - v66 (12/15): Task 1B says "Under the PWS, they also validate balances before FSM cutover" (Melissa; Sean dropped "PWS 2.3"). 2:45.
+- v67 (12/15): Innovation names "ELAINE, ICE's Databricks" and adds "Others build the platform; we build the accounting tools that run on it for OFM." (Allison facts, Gina differentiator; Deloitte not named). Trimmed "and other federal agencies" and "we estimate the effort and test around your close". 1:59.
 - v61 (12/14): Innovation script rewritten as one connected story (apps like Databricks as foundation, one integrated tool designed by accountants, control, proof, close), 1:59.
 - v60 (12/14): slide 12 decluttered: example panel attached to the approach box with the 67% proof inside, pain-points strip, risks and controls in one slim strip, Reusable and FSM in the footer, circle wording (FFMS to CARS; Help resolve it).
 - v59 (12/14, Jennifer and Gina email): say "the TFM"; standards order USSGL, FFMIA, the TFM, FMFIA, A-123; Task 1B warm open from Crystal and an accounting-behind-the-automation line; slide 12 table rows follow the PWS order (fund balance, payroll, intragovernmental, eliminations); slide 12 title leads with Team Empirical FM and AI experts (v58).
