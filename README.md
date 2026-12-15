@@ -3,7 +3,7 @@
 Working repo for Team Empirical's ICE OFM orals (12/16/2026). Edit the scripts as markdown, then run the compliance gates and rebuild the script and deck notes.
 
 ```
-current/   latest: team-deck.pptx (28 slides, no boneyard, Sean's notes), team-script-v53.docx, sean-script-v53-plain.docx, sean-script-v53-paste.html
+current/   latest: team-deck.pptx (28 slides, no boneyard, Sean's notes), team-script-v54.docx, sean-script-v54-plain.docx, sean-script-v54-paste.html
 source/    PWS, ITO (+ .txt for agents), Copilot analysis 12/14, team script 12/13 with comments, transcripts
 scripts/   one .md per slide section, every presenter (front matter: presenter, deck slide, target)
 tools/     build.py, rules.json (required/banned phrases), requirements.txt
@@ -24,6 +24,7 @@ All sections are plain spoken text, one version each, and must fit their targets
 - Sean's sections (08, 11, 27, and his intro paragraph) are plain from 12/14, and each fits its target. Innovation (27) is v50: Gary's framing "these are the apps you have that we'll use to create your tools" (1:50). 1A Experience (08) is v51 (2:10): FBI is the centerpiece per Jennifer (reimbursable agreement automation in Python, plus G-Invoicing and accrual automation); USCIS kept brief. Deck slide 9 FBI card text updated to match.
 - **Every teammate's section comes from the 12/13 team script.** It doesn't include their edits since then, the Copilot changes, Jennifer's FBI slide text, or Melissa's 12/14 updates. Pull the latest from the shared doc before editing their sections.
 - Teammates' files may include coaching notes or old drafts mixed in with spoken text, so their estimated times may be off until those lines are cleaned up or marked with `>`.
+- v54 (12/14): Innovation slide redrawn as one integrated tool (shared core strip, fund balance + GJ pre-check flow, apps as a foundation band, Management tab); Task 1B six steps boxed with an "Our approach" tab and the same-tool column shaded; 1A headline names the FBI; section 19 tells USCIS first to match the slide.
 - v53 (12/14 practice round): Task 1B (11) restructured approach-first with one fund balance with Treasury example end to end (2:45); Innovation (27) is one integrated tool plus the v51 compliance fixes (1:59); section 19 (CA3 FEMA/USCIS half) is Sean's again, cut to 1:15. Deck slides 12 and 27 updated to match.
 - `current/team-deck.pptx` is TEMPLATE 3 (12/13) with Sean's v44 slides swapped in. The acronym slide added later isn't in it.
 - The build checks phrases and timing at 115 wpm. It doesn't fact-check, so verify every number against a source.
