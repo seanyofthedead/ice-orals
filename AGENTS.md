@@ -57,7 +57,7 @@ Orals are Wed 12/16/2026, with a 60-minute hard limit. The panel (Jackie, Rob, T
 | 24 | 24-staffing-logistics | Crystal | 2:15 |
 | 25 | 25-schedule-project-plan | Melissa | 1:30 |
 | 26 | 26-phase-in | Crystal | 2:15 |
-| 27 | 27-innovation | **Sean** | 2:00 |
+| 27 | 27-innovation | **Sean** | 2:05 (Sean OK, 12/15 v72) |
 | 28 | 28-closing | Gary | 2:15 |
 
 Deck slide numbers are positions in `current/team-deck.pptx`. They differ from the numbers in the team script headings: slide "6" in the script is deck slide 9.

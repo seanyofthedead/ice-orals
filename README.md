@@ -3,7 +3,7 @@
 Working repo for Team Empirical's ICE OFM orals (12/16/2026). Edit the scripts as markdown, then run the compliance gates and rebuild the script and deck notes.
 
 ```
-current/   latest: team-deck.pptx (28 slides, no boneyard, Sean's notes), team-script-v71.docx, sean-script-v71-plain.docx, sean-script-v71-paste.html
+current/   latest: team-deck.pptx (28 slides, no boneyard, Sean's notes), team-script-v72.docx, sean-script-v72-plain.docx, sean-script-v72-paste.html
 source/    PWS, ITO (+ .txt for agents), Copilot analysis 12/14, team script 12/13 with comments, transcripts
 scripts/   one .md per slide section, every presenter (front matter: presenter, deck slide, target)
 tools/     build.py, rules.json (required/banned phrases), requirements.txt
@@ -34,6 +34,7 @@ All sections are plain spoken text, one version each, and must fit their targets
 - v69 (12/15): no PWS section numbers (Sean): Task 1B "We Approve AI under the PWS", Innovation "ICE approval under the PWS", Approve box "PWS use-case approval, security, governance". Times unchanged.
 - v70 (12/15, Gina rehearsal): Task 1B risks = ICE AI approval path we've worked through before (OCIO's AI intake, AI repository, DHS reporting), trading-partner late data kept; audit lens line ("Our people know FM and technology and bring an audit lens: we build for what auditors look for."); dropped "other branches can use it to pass TIER checks" and small trims. 2:45. Slide risk and controls strips updated.
 - v71 (12/15): Task 1B adds back reuse: "and other FR&A branches can reuse its abnormal-balance checks without new TIER errors." Target raised to 2:52 (Sean OK); total 57:04.
+- v72 (12/15): Innovation restores "and we estimate the effort and test around your close" (scheduling, ITO evaluation criteria); target 2:05 (Sean OK). Task 1B "these checks also validate balances"; "We Baseline; you Prioritize." 1A headline "ICE, DHS Components, and the FBI." to match team slide. Total 57:10.
 - v61 (12/14): Innovation script rewritten as one connected story (apps like Databricks as foundation, one integrated tool designed by accountants, control, proof, close), 1:59.
 - v60 (12/14): slide 12 decluttered: example panel attached to the approach box with the 67% proof inside, pain-points strip, risks and controls in one slim strip, Reusable and FSM in the footer, circle wording (FFMS to CARS; Help resolve it).
 - v59 (12/14, Jennifer and Gina email): say "the TFM"; standards order USSGL, FFMIA, the TFM, FMFIA, A-123; Task 1B warm open from Crystal and an accounting-behind-the-automation line; slide 12 table rows follow the PWS order (fund balance, payroll, intragovernmental, eliminations); slide 12 title leads with Team Empirical FM and AI experts (v58).

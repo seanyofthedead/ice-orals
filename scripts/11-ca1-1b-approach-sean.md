@@ -12,7 +12,7 @@ original_heading: "Slide 9 – CA 1, Task 1B, Approach (Sean) (Target (02:45)) (
 
 Crystal keeps your data clean. Here's how we build on it with AI-assisted data reconciliation. Team Empirical pairs accountants with experts in AI, which the PWS calls Super Intelligence, using the same six steps for every problem.
 
-We Baseline, and you Prioritize. We Approve AI under the PWS: use-case approval, security and governance. We Automate with rules. We Test DHS-approved AI in Databricks, in a parallel run for ICE's independent test and evaluation. We Operate: we monitor it continuously, re-test every change, and you can suspend it anytime.
+We Baseline; you Prioritize. We Approve AI under the PWS: use-case approval, security and governance. We Automate with rules. We Test DHS-approved AI in Databricks, in a parallel run for ICE's independent test and evaluation. We Operate: we monitor it continuously, re-test every change, and you can suspend it anytime.
 
 Our incumbent team mapped your pain points. Take fund balance with Treasury: rather than automating spreadsheets, we reimagine the process end to end. We identify, flag and help resolve discrepancies between FFMS and external systems like CARS and TIER. Rules match what they can and flag the rest in real time. Once approved, AI suggests the transaction behind each difference. It augments, not replaces, human review and decision-making.
 
@@ -22,4 +22,4 @@ The same tool helps automate and find efficiencies in fund balance with Treasury
 
 The risks we anticipate, we've worked through before: OCIO's AI intake, the AI repository and DHS reporting. If trading-partner data comes in late, we flag it for OFM.
 
-Every check strengthens internal controls under USSGL, FFMIA, the TFM, FMFIA and A-123. It's traceable, auditable and logged. Under the PWS, they also validate balances before FSM cutover. Melissa shows it next.
+Every check strengthens internal controls under USSGL, FFMIA, the TFM, FMFIA and A-123. It's traceable, auditable and logged. Under the PWS, these checks also validate balances before FSM cutover. Melissa shows it next.
