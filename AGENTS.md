@@ -63,7 +63,7 @@ Deck slide numbers are positions in `current/team-deck.pptx`. They differ from t
 
 ## Presenter notes
 - **Sean** (Guidehouse, AI and FM innovation):
-  - The only ICE work he may claim is ICE OPR machine-learning forecasting, in the past tense: forecast error about 20% to under 2%, and a 48-hour report to under 2 minutes. Never explain why OPR needed the report.
+  - The only ICE work he may claim is ICE OPR machine-learning forecasting, in the past tense: forecast error about 20% to under 2%, and a 48-hour tasker to under 2 minutes. Never explain why OPR needed the report.
   - Chris Tighe and Michele Jekel's Mission Support unit may be named aloud, but not on slides.
   - He has no firsthand ICE experience in fund balance with Treasury, intragovernmental, or payroll. Use "our team", not "I", for those.
   - DOJ proof: "about 67 percent of incoming transactions" auto-reconciled.
