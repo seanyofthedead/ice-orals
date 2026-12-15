@@ -22,4 +22,4 @@ The same tool helps automate and find efficiencies in fund balance with Treasury
 
 The risks we anticipate: if AI approval runs long, the rules keep running; if trading-partner data comes in late, we flag it for OFM.
 
-Every check strengthens internal controls under USSGL, FFMIA, the TFM, FMFIA and A-123. It's traceable, auditable and logged. Under PWS 2.3, they also validate balances before FSM cutover. Melissa shows it in practice next.
+Every check strengthens internal controls under USSGL, FFMIA, the TFM, FMFIA and A-123. It's traceable, auditable and logged. Under the PWS, they also validate balances before FSM cutover. Melissa shows it in practice next.
