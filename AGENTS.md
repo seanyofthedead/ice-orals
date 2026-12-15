@@ -50,7 +50,7 @@ Orals are Wed 12/16/2026, with a 60-minute hard limit. The panel (Jackie, Rob, T
 | 16 | 15-ca2-experience | Melissa | 2:30 |
 | 17 | 16-ca3-understanding | Melissa | 2:00 |
 | 18 | 17-ca3-approach | Jennifer | 2:45 |
-| 19 | 18/19 CA3 Experience (ICE part; FEMA/USCIS part) | Jennifer; TBD | 2:30 shared |
+| 19 | 18/19 CA3 Experience (ICE part; FEMA/USCIS part) | Jennifer; **Sean** | 2:30 shared (1:15 each) |
 | 20 | 20-transformation-plan | Jennifer | 2:30 |
 | 21-23 | 21 QA, 22 Customer service, 23 Risk | Gary | 1:30, 1:00, 2:00 |
 | 24 | 24-staffing-logistics | Crystal | 2:15 |
@@ -70,7 +70,9 @@ Deck slide numbers are positions in `current/team-deck.pptx`. They differ from t
   - DHS vouchers: an estimated 650 labor hours a year.
   - Melissa's Self-I story is OK to tell.
   - Keep "Once ICE grants access" and "no new technology to propose".
-  - Close Innovation with "Ready now. Steady service. Proven results." This is Gary's cue.
+  - Close Innovation with "Solutions already built. Steady service. Proven results." (v53, Sean approved 12/14). This is Gary's cue.
+  - Present Innovation as ONE integrated tool with six features, not six tools/systems (Melissa 12/14). Task 1B: approach first, then one fund balance with Treasury example end to end (Gina 12/14). Name Databricks, not Stella/DHSChat (Melissa 12/14).
+  - He presents the FEMA + USCIS half of CA3 Experience (section 19), after Jennifer's ICE half (confirmed 12/14).
 - **Jennifer**: the capability areas. She swapped FEMA for the FBI on 1A Experience. Her 12/14 call: FBI is the strongest BPR case (law enforcement, like ICE); say reimbursable agreement automation in Python with its time saved, plus G-Invoicing implementation and automated accrual estimates and entries; keep USCIS brief (Gary ends the deck with USCIS). Her CA2 and CA3 handoff lines still name Sean and need updating.
 - **Melissa**: now owns CA2 Experience and CA3 Understanding. She's updating the XL tracker.
 - **Crystal** (PM): Task 1B Understanding and Approach (five steps: Obtain, Validate, Process, Report, Preserve), staffing, phase-in. Her line into Innovation: "Next, Sean will talk about our impressive innovations."

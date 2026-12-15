@@ -56,7 +56,9 @@
       "feasible",
       "risks we anticipate",
       "trading-partner data comes in late",
-      "PWS 2.3"
+      "PWS 2.3",
+      "PWS also calls SI",
+      "same six steps for every problem"
     ],
     "27-innovation": [
       "A person approves every fix",
@@ -64,9 +66,18 @@
       "within DHS headquarters requirements",
       "Once ICE grants access",
       "no new technology to propose",
-      "Ready now. Steady service. Proven results.",
+      "Solutions already built. Steady service. Proven results.",
       "library",
-      "PWS Section 21"
+      "PWS Section 21",
+      "innovative tools",
+      "monitor or suspend",
+      "logged",
+      "one integrated tool"
+    ],
+    "19-ca3-experience-fema-uscis": [
+      "Microsoft Access onto Databricks",
+      "3,200 requirements",
+      "Transformation Plan"
     ]
   },
   "required_note": "Hard gate: every phrase listed for a section must appear in its spoken text. Add entries for teammates' sections (from the PWS/ITO) as they're cleaned up.",
