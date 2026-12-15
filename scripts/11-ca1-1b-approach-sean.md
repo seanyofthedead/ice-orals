@@ -12,7 +12,7 @@ original_heading: "Slide 9 – CA 1, Task 1B, Approach (Sean) (Target (02:45)) (
 
 Crystal keeps your data clean; I'm excited to show what we build on it. Here's how we provide AI-assisted data reconciliation. Team Empirical pairs accountants with experts in AI, which the PWS calls Super Intelligence, using the same six steps for every problem.
 
-We Baseline, and you Prioritize. We Approve AI under Section 21: use-case approval, security and governance. We Automate with rules. We Test DHS-approved AI in Databricks, in a parallel run for ICE's independent test and evaluation. We Operate: we monitor it continuously, re-test every change, and you can suspend it anytime.
+We Baseline, and you Prioritize. We Approve AI under the PWS: use-case approval, security and governance. We Automate with rules. We Test DHS-approved AI in Databricks, in a parallel run for ICE's independent test and evaluation. We Operate: we monitor it continuously, re-test every change, and you can suspend it anytime.
 
 With our incumbent team, we mapped your pain points. Take fund balance with Treasury: rather than automating today's spreadsheets, we reimagine the process end to end. We identify, flag and help resolve discrepancies between FFMS and external systems like CARS and TIER. Rules match what they can, flagging the rest in real time. Once approved, AI suggests the transaction behind each difference. It augments, not replaces, human review and decision-making.
 

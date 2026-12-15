@@ -20,6 +20,7 @@ Orals are Wed 12/16/2026, with a 60-minute hard limit. The panel (Jackie, Rob, T
 - Banned style words are reported as WARN. Fix them in your own sections and flag them to the owner in teammates' sections.
 
 ## Global rules (all sections)
+- No PWS section numbers when speaking or on slides (Sean 12/15): say "the PWS", "the requirements" or "the solicitation", never "Section 21" or "PWS 2.3".
 1. Never cut PWS/ITO-required words or evaluation keywords to save time. Compliance beats brevity. Required phrases for each section live in `tools/rules.json`.
 2. Use verified numbers only. Don't invent or round up claims. Don't claim $1.1M, 94%, or demos as delivered work. Say "estimated" where the source says estimated.
 3. No instant-start claims. Tools need ICE approval and access first ("Once ICE grants access"). Don't say "right away" or "start immediately", and don't imply tools are already deployed at ICE or free.

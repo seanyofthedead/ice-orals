@@ -14,7 +14,7 @@ Our innovation starts with apps you already have, like Databricks, which ICE is 
 
 We build one integrated tool, not six systems, designed by our accountants to rethink the process, not just automate a spreadsheet. Picture a fund balance with Treasury difference: the tool finds the transaction behind it, drafts the fix, and checks for TIER errors before the GJ posts. The same tool covers intragovernmental, eliminations, payroll after privacy review, and abnormal balances before close. You choose which features come first.
 
-You stay in control. A person approves every fix, and every result is logged. Repeat differences become new checks, each re-tested and approved by ICE. We use AI only after ICE approval under PWS Section 21, within DHS headquarters requirements, and ICE can monitor or suspend any tool. As FSM arrives and DHS approves new AI tools, we add them the same way.
+You stay in control. A person approves every fix, and every result is logged. Repeat differences become new checks, each re-tested and approved by ICE. We use AI only after ICE approval under the PWS, within DHS headquarters requirements, and ICE can monitor or suspend any tool. As FSM arrives and DHS approves new AI tools, we add them the same way.
 
 We've done it before: at ICE OPR, our machine learning cut forecast error from about 20 percent to under 2 percent, and our DHS voucher automation saves an estimated six hundred fifty labor hours a year.
 
