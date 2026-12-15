@@ -14,10 +14,10 @@ Here's what that BPR approach has already delivered, starting with FR&A. Because
 
 For FR&A, our team assessed 81 current-state processes, developed 9 FFMS system change requests, and automated 2 Excel-based processes. Processing times dropped from days to minutes, saving nearly 200 labor hours a year.
 
-At USCIS, in the same FSM deployment group as ICE, our team led BPR from current-state assessment to future-state design, delivering more than 70 financial management solutions that improved auditability and decision-making. One example: we moved reconciliation and reporting off Microsoft Access onto Databricks, with automated data quality checks built in.
+At USCIS, which shares ICE's FSM cube, our team led BPR from current-state assessment to future-state design, delivering more than 70 financial management solutions that improved auditability and decision-making. One example: we moved reconciliation and reporting off Microsoft Access onto Databricks, with automated data quality checks built in.
 
 Our strongest BPR story is the FBI, a law enforcement agency like ICE. We automated reimbursable agreement billing and collections using Python, cutting processing time 98 percent, from three hours to six minutes. And that wasn't our only FBI work. We implemented G-Invoicing across agencies, a multi-year effort, and we automated accrual estimates and entries. Reimbursable agreements, G-Invoicing and accrual entries are all tasks in your PWS, so these results apply directly to ICE.
 
-In every redesign, we check the accounting against USSGL, the TFM and OMB A-123 controls before it goes live. With ICE moving to SAP S/4HANA, we'll expand BPR across more FR&A processes to find impacts early, and use automation and AI to spot anomalies and improve data quality.
+In every redesign, we check the accounting against USSGL accounts, the TFM and OMB A-123 controls before it goes live. With ICE moving to SAP S/4HANA, we'll expand BPR across more FR&A processes to find impacts early, and use automation and AI to spot anomalies and improve data quality.
 
 So what does that mean for the work FR&A does today? Crystal shows us next.

@@ -4,7 +4,7 @@ deck_slide: 27
 slide_label: "23"
 title: "Innovation"
 presenter: "Sean"
-target: "2:05"
+target: "2:16"
 write_notes: true
 source: "v67 (12/15): ELAINE named (Allison), platform vs accounting tools differentiator (Gina); v61 connected story"
 original_heading: "Slide 23 – Innovation (Sean) (Target (02:00)) (3:01)"
@@ -18,4 +18,4 @@ You stay in control. A person approves every fix, and every result is logged. Re
 
 We've done it before: at ICE OPR, our machine learning cut forecast error from about 20 percent to under 2 percent, and our DHS voucher automation saves an estimated six hundred fifty labor hours a year.
 
-Ready to adapt. Steady service. Proven results. Gary closes next.
+That is what Team Empirical brings to ICE: tools that are ready to be configured to your environment now, with proven results. I'll turn it over to Gary for closing remarks.
