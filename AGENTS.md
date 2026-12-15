@@ -45,7 +45,7 @@ Orals are Wed 12/16/2026, with a 60-minute hard limit. The panel (Jackie, Rob, T
 | 7-8 | 06/07 CA1 Task 1A Understanding, Approach | Jennifer | 2:00, 2:45 |
 | 9 | 08-ca1-1a-experience | **Sean** | 2:30 |
 | 10-11 | 09/10 Task 1B Understanding, Approach | Crystal | 2:00, 2:45 |
-| 12 | 11-ca1-1b-approach-sean | **Sean** | 2:45 |
+| 12 | 11-ca1-1b-approach-sean | **Sean** | 2:52 (Sean OK, 12/15 v71) |
 | 13 | 12-ca1-1b-experience | Melissa | 2:30 |
 | 14-15 | 13/14 CA2 Understanding, Approach | Jennifer | 2:00, 2:45 |
 | 16 | 15-ca2-experience | Melissa | 2:30 |
