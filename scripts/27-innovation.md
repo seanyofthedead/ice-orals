@@ -6,11 +6,11 @@ title: "Innovation"
 presenter: "Sean"
 target: "2:16"
 write_notes: true
-source: "v75 (12/18): Gina 12/17 email opening and closing; v67 (12/15): ELAINE named (Allison), platform vs accounting tools differentiator (Gina); v61 connected story"
+source: "v76 (12/18): plain opening line; v75 (12/18): Gina 12/17 email opening and closing; v67 (12/15): ELAINE named (Allison), platform vs accounting tools differentiator (Gina); v61 connected story"
 original_heading: "Slide 23 – Innovation (Sean) (Target (02:00)) (3:01)"
 ---
 
-Our innovation starts with something as important as the technology: knowing where it makes the biggest difference. Because our team knows OFM's financial processes, data challenges, and reporting requirements, we can target automation and AI toward the issues that consume your team's time and create operational risk.
+Our innovation starts with knowing where AI makes the biggest difference for OFM, not with technology. Because our team knows OFM's financial processes, data challenges, and reporting requirements, we can target automation and AI toward the issues that consume your team's time and create operational risk.
 
 We build on platforms ICE is already establishing, like Databricks through ELAINE, so there's no new technology to propose. Once ICE grants access, we bring innovative tools from our library, proven at DHS.
 
