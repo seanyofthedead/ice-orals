@@ -10,6 +10,8 @@ source: "v76 (12/18): plain opening line; v75 (12/18): Gina 12/17 email opening 
 original_heading: "Slide 23 – Innovation (Sean) (Target (02:00)) (3:01)"
 ---
 
+> Backup presenter: Jennifer (sitting with Sean). If Sean drops, she keeps reading from here.
+
 Our innovation starts with knowing where AI makes the biggest difference for OFM, not with technology. Because our team knows OFM's financial processes, data challenges, and reporting requirements, we can target automation and AI toward the issues that consume your team's time and create operational risk.
 
 We build on platforms ICE is already establishing, like Databricks through ELAINE, so there's no new technology to propose. Once ICE grants access, we bring innovative tools from our library, proven at DHS.
